@@ -1,6 +1,6 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v96 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v97 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
    Live URL  : https://sd1godegan.github.io/web/theme.css?v=94
    Site      : https://sd1godegan.sch.id
@@ -10,7 +10,7 @@
    - Cascade layers declared upfront for Phase 2 !important cleanup.
    - Tiered :root design tokens (primitive -> semantic -> component).
    - Blogger <b:skin> variables and XML-expression <style> blocks remain
-     inside Theme_Blogger_SD_Negeri_1_Godegan_v96.xml so Blogger Layout
+     inside Theme_Blogger_SD_Negeri_1_Godegan_v97.xml so Blogger Layout
      continues to work safely without visual regression.
    ========================================================================== */
 
@@ -1277,7 +1277,7 @@ html body #godegan-live-content.gd-tanpa-agenda #section-berita{grid-column:1/-1
 /* ==========================================================================
    9. Permanent Fixed Header & Modal-Open Guard
    ========================================================================== */
-/* v96: header FIXED permanen + modal-open guard + pembersihan aturan .sticky Contempo + kunci urutan logo/nav + kebal override halaman lama */
+/* v97: header FIXED permanen + modal-open guard + pembersihan aturan .sticky Contempo + kunci urutan logo/nav + kebal override halaman lama */
 html,body{overflow-x:clip!important;scroll-padding-top:92px}
 body:has(.godegan-slider),
 body:has(#godegan-info,#godegan-content-page),
