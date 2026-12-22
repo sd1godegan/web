@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Compiled Legacy Base (Contempo)
-   Version   : v93 (Hybrid Phase 2 — Extracted from <b:skin>)
+   Version   : v94 (Hybrid Phase 2 — Fix stray CDATA close token)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/base-legacy.css?v=93
+   Live URL  : https://sd1godegan.github.io/web/base-legacy.css?v=94
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-23
    --------------------------------------------------------------------------
@@ -2518,7 +2518,6 @@ body.home .godegan-slider { margin-top:12px!important; }
   .centered-top-container .header-widget p { font-size:7px!important; }
 }
 
-]]>
 /* Homepage photo slider v17 — refined wide editorial layout */
 .godegan-slider{position:relative;isolation:isolate;overflow:hidden;margin:16px 0 34px;min-height:clamp(430px,46vw,620px);border-radius:18px;background:#123d2a;color:#fff;box-shadow:0 18px 44px rgba(16,61,39,.16);border:1px solid rgba(201,168,124,.32)}
 .godegan-slides{position:absolute;inset:0}

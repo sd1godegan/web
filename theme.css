@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v93 (Hybrid Phase 2 — Paired with base-legacy.css)
+   Version   : v94 (Hybrid Phase 2 — Paired with base-legacy.css)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=93
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=94
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-23
    --------------------------------------------------------------------------
@@ -10,7 +10,7 @@
    - Cascade layers declared upfront for Phase 2 !important cleanup.
    - Tiered :root design tokens (primitive -> semantic -> component).
    - Blogger <b:skin> variables and XML-expression <style> blocks remain
-     inside Theme_Blogger_SD_Negeri_1_Godegan_v93.xml so Blogger Layout
+     inside Theme_Blogger_SD_Negeri_1_Godegan_v94.xml so Blogger Layout
      continues to work safely without visual regression.
    ========================================================================== */
 
@@ -1298,7 +1298,7 @@ html body #godegan-live-content.gd-tanpa-agenda #section-berita{grid-column:1/-1
 /* ==========================================================================
    9. Permanent Fixed Header & Modal-Open Guard
    ========================================================================== */
-/* v93: header FIXED permanen + modal-open guard + pembersihan aturan .sticky Contempo + kunci urutan logo/nav + kebal override halaman lama */
+/* v94: header FIXED permanen + modal-open guard + pembersihan aturan .sticky Contempo + kunci urutan logo/nav + kebal override halaman lama */
 html,body{overflow-x:clip!important;scroll-padding-top:92px}
 body:has(.godegan-slider),
 body:has(#godegan-info,#godegan-content-page),
