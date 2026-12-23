@@ -1,6 +1,6 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v97 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v98 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
    Live URL  : https://sd1godegan.github.io/web/theme.css?v=94
    Site      : https://sd1godegan.sch.id
@@ -1361,3 +1361,13 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
     overflow-y:auto!important;
   }
 }
+
+/* v98: proporsi seragam di semua halaman */
+html body #gd-page#gd-page{max-width:1080px!important}
+html body #gd-page#gd-page .gd-hero{height:auto!important;min-height:clamp(240px,34vh,340px)!important;padding-top:28px!important;padding-bottom:60px!important;box-sizing:border-box}
+html body #gd-page#gd-page .gd-hero h1{font-size:clamp(28px,3.4vw,42px)!important;margin-top:6px!important;margin-bottom:8px!important}
+html body #gd-page#gd-page .gd-hero p{font-size:clamp(14px,1.2vw,16px)!important}
+html body #gd-page#gd-page .gd-panel,html body #gd-page#gd-page .gd-section{border-radius:18px!important}
+html body #gd-page#gd-page .gd-ag-card,html body #gd-page#gd-page .gd-cal-card,html body #gd-page#gd-page .gd-card,html body #gd-page#gd-page .gd-link-card,html body #gd-page#gd-page .gd-sop-card,html body #gd-page#gd-page .gd-stat-card,html body #gd-page#gd-page .gs-card{border-radius:12px!important}
+html body #gd-page#gd-page .gd-ag-date span,html body #gd-page#gd-page .gd-ann-badge,html body #gd-page#gd-page .gd-badge,html body #gd-page#gd-page .gd-cal-legend,html body #gd-page#gd-page .gd-cal-link,html body #gd-page#gd-page .gd-cal-weekdays,html body #gd-page#gd-page .gd-eyebrow,html body #gd-page#gd-page .gd-filter-info button,html body #gd-page#gd-page .gd-gender-class-table th,html body #gd-page#gd-page .gd-gender-value small,html body #gd-page#gd-page .gd-kicker,html body #gd-page#gd-page .gd-link-card small,html body #gd-page#gd-page .gd-mbadge,html body #gd-page#gd-page .gd-page-foot,html body #gd-page#gd-page .gd-sop-badge,html body #gd-page#gd-page .gd-ver,html body #gd-page#gd-page .gs-poster-badge{font-size:12px!important}
+@media(max-width:600px){html body #gd-page#gd-page .gd-hero{height:auto!important;min-height:210px!important;padding-bottom:48px!important}}
