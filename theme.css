@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v112 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v113 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=112
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=113
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -1410,7 +1410,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
 
 @media (prefers-reduced-motion:reduce){}
 
-/* ===== v112: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
+/* ===== v113: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
 html, body {
   overflow-x: clip !important;
 }
@@ -1669,7 +1669,7 @@ html body .godegan-shortcuts {
   }
 }
 
-/* ===== v112: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
+/* ===== v113: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
 /* Desktop default (>= 1024px) */
 html body .godegan-slider {
   height: clamp(420px, 58svh, 600px) !important;
@@ -1789,5 +1789,45 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
     font-size: 12.5px !important;
     line-height: 1.35 !important;
     max-width: 460px !important;
+  }
+}
+
+/* ===== v113: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
+@media (min-width: 1024px) {
+  html body .gd-footer .gd-footer-grid {
+    align-items: stretch !important;
+  }
+  html body .gd-footer .gd-f-map,
+  html body .gd-footer .gd-f-feedback {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  html body .gd-footer .gd-footer-map {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    margin-top: 0 !important;
+  }
+  html body .gd-footer .gd-footer-map iframe {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    min-height: 220px !important;
+  }
+  html body .gd-footer .gd-footer-map-link {
+    margin-top: 10px !important;
+    flex: 0 0 auto !important;
+  }
+  html body .gd-footer .gd-fb-form {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  html body .gd-footer .gd-fb-form textarea {
+    flex: 1 1 auto !important;
+    min-height: 150px !important;
+    max-height: 320px !important;
+  }
+  html body .gd-footer .gd-fb-btn {
+    margin-top: auto !important;
   }
 }
