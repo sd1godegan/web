@@ -1,16 +1,15 @@
-# SD Negeri 1 Godegan — Web Assets (GitHub Pages)
+# sd1godegan-web v102
 
-Repositori aset CSS, JavaScript, dan logo eksternal untuk situs publik **SD Negeri 1 Godegan** (`https://sd1godegan.sch.id`).
+Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR) untuk repository GitHub `sd1godegan/web`.
 
-## Versi Aktif
-- **Versi:** `v97` (Fase 4 — Ekstraksi JS inline ke `app.js`)
-- **Tanggal:** 2026-12-23
-- **Tema Blogger pasangan:** `Theme_Blogger_SD_Negeri_1_Godegan_v97.xml`
+## Isi Paket (Semua diselaraskan ke v102)
+- `base-legacy.css` — gaya dasar kompatibilitas Blogger (`?v=102`)
+- `theme.css` — gaya tema utama SD Negeri 1 Godegan (`?v=102`)
+- `app.js` — logika dinamis Beranda & cache SWR `gd_home_v1` / `gd_banners_v1` (`?v=102`)
+- `logo-sd1godegan.webp` — logo resmi sekolah
+- `welcome.css` — gaya mandiri Layer 1 Welcome Page / Digital School Gateway (`?v=102`)
+- `welcome.js` — logika sambutan dinamis, jam digital WIB, motivasi, dan navigasi layanan (`?v=102`)
+- `welcome-preload.js` — silent preloader publik yang langsung mengisi cache `gd_home_v1` & `gd_banners_v1` (`?v=102`)
 
-## Daftar File
-| File | URL Live | Keterangan |
-| --- | --- | --- |
-| `logo-sd1godegan.webp` | `https://sd1godegan.github.io/web/logo-sd1godegan.webp?v=97` | Logo sekolah WebP standalone. |
-| `base-legacy.css` | `https://sd1godegan.github.io/web/base-legacy.css?v=97` | Base CSS Contempo hasil kompilasi bersih. |
-| `theme.css` | `https://sd1godegan.github.io/web/theme.css?v=97` | Design tokens `:root`, `@layer`, header fixed, slider, dan gaya kustom sekolah. |
-| `app.js` | `https://sd1godegan.github.io/web/app.js?v=97` | Modul JavaScript utama (statistik, sambutan KS, slider, header observer, saran footer). |
+## Cara Menguji Ulang Welcome Page
+Tambahkan `?welcome=1` atau `#welcome` pada halaman utama (`https://sd1godegan.sch.id/?welcome=1`).

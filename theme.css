@@ -1,6 +1,6 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v97 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v102 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
    Live URL  : https://sd1godegan.github.io/web/theme.css?v=94
    Site      : https://sd1godegan.sch.id
@@ -1277,7 +1277,7 @@ html body #godegan-live-content.gd-tanpa-agenda #section-berita{grid-column:1/-1
 /* ==========================================================================
    9. Permanent Fixed Header & Modal-Open Guard
    ========================================================================== */
-/* v97: header FIXED permanen + modal-open guard + pembersihan aturan .sticky Contempo + kunci urutan logo/nav + kebal override halaman lama */
+/* v102: header FIXED permanen + modal-open guard + pembersihan aturan .sticky Contempo + kunci urutan logo/nav + kebal override halaman lama */
 html,body{overflow-x:clip!important;scroll-padding-top:92px}
 body:has(.godegan-slider),
 body:has(#godegan-info,#godegan-content-page),
