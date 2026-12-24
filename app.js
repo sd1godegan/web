@@ -1,6 +1,6 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v109 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version   : v111 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
    Live URL  : https://sd1godegan.github.io/web/app.js?v=109
    Site      : https://sd1godegan.sch.id
@@ -13,7 +13,7 @@
 
 
 /* --- Module 1 (from XML L714) --- */
-/* v109: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
+/* v111: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
 (function(){
   if(!document.querySelector||location.pathname.indexOf('/p/')===0)return;
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
@@ -91,11 +91,11 @@
   'use strict';
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
   var ITEMS=[
-    {key:['murid','jumlah_siswa'],label:'Murid',href:'/p/murid.html',icon:"<circle cx='9' cy='8' r='3.5'/><path d='M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 5a3.5 3.5 0 010 6.5M18 14c2 .8 3.5 3 3.5 6'/>"},
-    {key:['guru_staf','staf'],label:'Guru dan tenaga kependidikan',href:'/p/guru-dan-staf.html',icon:"<circle cx='12' cy='7' r='4'/><path d='M4 21c0-5 4-7 8-7s8 2 8 7M12 14v7'/>"},
-    {key:['rombel','jumlah_rombel'],label:'Kelas',href:'/p/fasilitas-sekolah.html',icon:"<path d='M3 21V9l9-6 9 6v12zM9 21v-6h6v6'/>"},
-    {key:['ekstrakurikuler'],label:'Ekstrakurikuler',href:'/p/ekstrakurikuler.html',icon:"<circle cx='12' cy='12' r='9'/><path d='M3 12h18M12 3v18M6 6c4 3 4 9 0 12M18 6c-4 3-4 9 0 12'/>"},
-    {key:['prestasi'],label:'Prestasi tercatat',href:'/p/prestasi.html',icon:"<path d='M8 3h8v6a4 4 0 01-8 0zM8 5H4c0 3 2 5 4 5M16 5h4c0 3-2 5-4 5M12 13v4M8 21h8l-1-4H9z'/>"}
+    {key:['murid','jumlah_siswa'],label:'Murid',href:'/p/murid.html',icon:"<circle cx='9' cy='8' r='3.2'/><path d='M3 19.5c0-3.4 2.7-5.5 6-5.5s6 2.1 6 5.5'/><circle cx='17' cy='9' r='2.4'/><path d='M16.5 14.3c2.4.4 4.5 2 4.5 5.2'/>"},
+    {key:['guru_staf','staf'],label:'Guru & Tendik',href:'/p/guru-dan-staf.html',icon:"<path d='M2 9.5L12 4.5l10 5-10 5z'/><path d='M6 11.7V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-4.3'/><path d='M22 9.5V15'/>"},
+    {key:['rombel','jumlah_rombel'],label:'Kelas',href:'/p/fasilitas-sekolah.html',icon:"<path d='M3 10.5L12 4l9 6.5'/><path d='M5 10v10h14V10'/><path d='M9.5 20v-5.5h5V20'/><path d='M8.5 12h2M13.5 12h2'/>"},
+    {key:['ekstrakurikuler'],label:'Ekskul',href:'/p/ekstrakurikuler.html',icon:"<polygon points='12 3.2 14.7 8.7 20.8 9.6 16.4 13.8 17.4 19.9 12 17 6.6 19.9 7.6 13.8 3.2 9.6 9.3 8.7 12 3.2'/>"},
+    {key:['prestasi'],label:'Prestasi',href:'/p/prestasi.html',icon:"<path d='M8 4h8v5.5a4 4 0 01-8 0z'/><path d='M8 6H4.5c0 2.8 1.5 4.5 3.5 4.5M16 6h3.5c0 2.8-1.5 4.5-3.5 4.5'/><path d='M12 13.5v4.5M8.5 20.5h7l-.8-2.5H9.3z'/>"}
   ];
   function pick(obj,keys){
     for(var i=0;i<keys.length;i++){if(obj&&obj[keys[i]]!=null&&obj[keys[i]]!=='')return Number(obj[keys[i]]);}
@@ -574,7 +574,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           var a=document.createElement('article');
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
-          var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1200').replace(/[/]s[0-9]+[/]/,'/s1200/');
+          var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=111';
+          var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
           im.className='godegan-slide-img';
@@ -582,9 +584,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           im.alt=String(x.judul||'SD Negeri 1 Godegan');
           im.loading=i===0?'eager':'lazy';
           im.decoding=i===0?'sync':'async';
-          if(i===0){im.setAttribute('fetchpriority','high');}
+          if(i===0){im.setAttribute('fetchpriority','high');im.onerror=function(){if(im.src!==u){im.onerror=null;im.src=u;}};}
           im.onload=function(){if(i===0&&rootEl)rootEl.classList.add('gd-img-ready');};
-          im.src=u;
+          im.src=srcUrl;
           if(i===0&&im.complete&&rootEl)rootEl.classList.add('gd-img-ready');
           a.appendChild(im);
           var judulTxt=String(x.judul||'').trim();

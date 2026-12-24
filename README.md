@@ -1,8 +1,8 @@
-# sd1godegan-web v109
+# sd1godegan-web v111
 
 Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR) untuk repository GitHub `sd1godegan/web`.
 
-## Isi Paket (Semua diselaraskan ke v109)
+## Isi Paket (Semua diselaraskan ke v111)
 - `base-legacy.css` — gaya dasar kompatibilitas Blogger (`?v=109`)
 - `theme.css` — gaya tema utama SD Negeri 1 Godegan (`?v=109`)
 - `app.js` — logika dinamis Beranda & cache SWR `gd_home_v1` / `gd_banners_v1` (`?v=109`)
