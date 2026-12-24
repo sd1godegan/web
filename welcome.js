@@ -1,4 +1,4 @@
-/* SD Negeri 1 Godegan — Welcome Page (Digital School Gateway) · v102 */
+/* SD Negeri 1 Godegan — Welcome Page (Digital School Gateway) · v105 */
 (function () {
   'use strict';
   var SEEN_KEY = 'gd_welcome_seen_v1';
@@ -31,6 +31,12 @@
       url: 'https://sd1godegan.github.io/sis',
       external: true,
       ico: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>'
+    },
+    {
+      name: 'SPMB',
+      sub: 'Info & Pengumuman Murid Baru',
+      url: 'https://sd1godegan.sch.id/p/spmb.html',
+      ico: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/>'
     },
     {
       name: 'SKM',
@@ -77,7 +83,7 @@
     var gEl = document.getElementById('gdwGreet');
     var cEl = document.getElementById('gdwClock');
     var dEl = document.getElementById('gdwDate');
-    if (gEl) gEl.textContent = 'Selamat Datang · ' + getGreeting(wib.getHours());
+    if (gEl) gEl.textContent = getGreeting(wib.getHours()) + '.';
     if (cEl) cEl.textContent = hh + ':' + mm + ':' + ss + ' WIB';
     if (dEl) {
       try {
@@ -118,39 +124,53 @@
     root.setAttribute('data-gdw-ready', '1');
     var cardsHtml = SERVICES.map(function (s) {
       var extAttr = s.external ? ' target="_blank" rel="noopener noreferrer"' : '';
-      return '<a class="gdw-svc" href="' + s.url + '" data-gdw-nav="1"' + extAttr + '>' +
+      var arr = s.external ? '&#8599;' : '&rarr;';
+      var arrTitle = s.external ? ' title="Buka di tab baru"' : '';
+      return '<a class="gdw-svc" href="' + s.url + '" data-gdw-nav="1"' + extAttr + arrTitle + '>' +
         '<span class="gdw-svc-ico"><svg viewBox="0 0 24 24" aria-hidden="true">' + s.ico + '</svg></span>' +
-        '<span class="gdw-svc-name">' + s.name + '</span>' +
-        '<span class="gdw-svc-sub">' + s.sub + '</span>' +
+        '<span class="gdw-svc-txt">' +
+          '<span class="gdw-svc-name">' + s.name + '</span>' +
+          '<span class="gdw-svc-sub">' + s.sub + '</span>' +
+        '</span>' +
+        '<span class="gdw-svc-arr" aria-hidden="true">' + arr + '</span>' +
       '</a>';
     }).join('');
 
     root.innerHTML =
       '<div class="gdw-shell">' +
-        '<header class="gdw-hero">' +
-          '<div class="gdw-logo-wrap"><img class="gdw-logo" src="' + LOGO_URL + '" alt="Logo SD Negeri 1 Godegan" width="68" height="68" /></div>' +
-          '<span class="gdw-kicker">Digital School Gateway</span>' +
-          '<h1 class="gdw-title">SD NEGERI 1 GODEGAN</h1>' +
-          '<p class="gdw-slogan">GODEGAN BERSINAR</p>' +
-          '<div class="gdw-meta-row">' +
-            '<span class="gdw-greet" id="gdwGreet">Selamat Datang</span>' +
-            '<span class="gdw-clock-pill"><span class="gdw-clock-dot" aria-hidden="true"></span><span id="gdwClock">--:--:-- WIB</span><span>·</span><span id="gdwDate"></span></span>' +
-          '</div>' +
-          '<div class="gdw-quote-box"><p class="gdw-quote" id="gdwQuote">"' + QUOTES[0] + '"</p></div>' +
-        '</header>' +
-        '<button type="button" class="gdw-main-card" id="gdwEnterSite">' +
-          '<div class="gdw-main-left">' +
-            '<span class="gdw-main-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>' +
-            '<div>' +
-              '<span class="gdw-main-badge">Akses Utama</span>' +
-              '<div class="gdw-main-title">WEBSITE SEKOLAH</div>' +
-              '<p class="gdw-main-desc">Pusat informasi dan pelayanan publik sekolah.</p>' +
+        '<header class="gdw-topbar">' +
+          '<div class="gdw-brand">' +
+            '<div class="gdw-logo-wrap"><img class="gdw-logo" src="' + LOGO_URL + '" alt="Logo SD Negeri 1 Godegan" width="44" height="44" decoding="async" /></div>' +
+            '<div class="gdw-brand-txt">' +
+              '<div class="gdw-title">SD NEGERI 1 GODEGAN</div>' +
+              '<div class="gdw-slogan">GODEGAN BERSINAR</div>' +
             '</div>' +
           '</div>' +
-          '<span class="gdw-main-cta">Masuk Beranda <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>' +
-        '</button>' +
-        '<div class="gdw-sec-lbl">Layanan Pendukung</div>' +
-        '<nav class="gdw-grid" aria-label="Layanan Digital SD Negeri 1 Godegan">' + cardsHtml + '</nav>' +
+          '<div class="gdw-clock-pill"><span class="gdw-clock-dot" aria-hidden="true"></span><span id="gdwClock">--:--:-- WIB</span><span>&middot;</span><span id="gdwDate"></span></div>' +
+        '</header>' +
+        '<main class="gdw-split">' +
+          '<section class="gdw-left">' +
+            '<span class="gdw-kicker">Digital School Gateway</span>' +
+            '<h1 class="gdw-greet" id="gdwGreet">Selamat Datang.</h1>' +
+            '<p class="gdw-sub-intro">Satu pintu masuk menuju informasi resmi sekolah dan layanan ekosistem digital SD Negeri 1 Godegan.</p>' +
+            '<div class="gdw-quote-box"><p class="gdw-quote" id="gdwQuote">"' + QUOTES[0] + '"</p></div>' +
+            '<button type="button" class="gdw-main-card" id="gdwEnterSite">' +
+              '<div class="gdw-main-left">' +
+                '<span class="gdw-main-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>' +
+                '<div>' +
+                  '<span class="gdw-main-badge">Akses Utama</span>' +
+                  '<div class="gdw-main-title">WEBSITE SEKOLAH</div>' +
+                  '<p class="gdw-main-desc">Pusat informasi dan pelayanan publik sekolah.</p>' +
+                '</div>' +
+              '</div>' +
+              '<span class="gdw-main-cta">Masuk Beranda <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>' +
+            '</button>' +
+          '</section>' +
+          '<aside class="gdw-right" aria-label="Layanan Pendukung">' +
+            '<div class="gdw-sec-lbl">Layanan Pendukung</div>' +
+            '<nav class="gdw-grid" aria-label="Layanan Digital SD Negeri 1 Godegan">' + cardsHtml + '</nav>' +
+          '</aside>' +
+        '</main>' +
         '<footer class="gdw-foot">Satu pintu masuk, banyak layanan digital, satu identitas sekolah: GODEGAN BERSINAR.</footer>' +
       '</div>';
 

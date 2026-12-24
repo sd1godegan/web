@@ -1,6 +1,6 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v102 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version   : v105 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
    Live URL  : https://sd1godegan.github.io/web/app.js?v=97
    Site      : https://sd1godegan.sch.id
