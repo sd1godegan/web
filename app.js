@@ -1,10 +1,10 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v105 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version   : v106 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=97
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=106
    Site      : https://sd1godegan.sch.id
-   Updated   : 2026-12-23
+   Updated   : 2026-12-24
    --------------------------------------------------------------------------
    Loaded with defer right before </body> so HTML parses without blocking.
    Uses early parallel fetch window.__gdHomeEarlyFetch initiated in <head>.
@@ -13,14 +13,36 @@
 
 
 /* --- Module 1 (from XML L714) --- */
-/* v84: 1 request gabungan action=publicHome + cache localStorage stale-while-revalidate (fallback otomatis ke endpoint satuan jika belum aktif) */
+/* v106: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
 (function(){
   if(!document.querySelector||location.pathname.indexOf('/p/')===0)return;
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
-  var KEY='gd_home_v1',TTL=300000,listeners=[],latest=null,done=false,failed=false;
+  var SNAPSHOT='https://sd1godegan.github.io/web/home.json';
+  var KEY='gd_home_v1',TTL=300000,STALE_MAX=86400000,listeners=[],latest=null,done=false,failed=false,preloadedSlide='';
+  function preloadSlide(d){
+    try{
+      var s=d&&d.slider&&d.slider[0];
+      var u=s&&(s.gambar_url||s.thumbnail_url||s.url||'');
+      if(!u||u===preloadedSlide)return;
+      preloadedSlide=u;
+      var l=document.createElement('link');
+      l.rel='preload';l.as='image';l.href=u;
+      try{l.fetchPriority='high';}catch(e){}
+      document.head.appendChild(l);
+    }catch(e){}
+  }
+  var needRevalidate=true;
   try{
     var raw=localStorage.getItem(KEY);
-    if(raw){var obj=JSON.parse(raw);if(obj&&obj.t&&Date.now()-obj.t<TTL&&obj.d&&obj.d.ok){latest=obj.d;}}
+    if(raw){
+      var obj=JSON.parse(raw);
+      var age=obj&&obj.t?Date.now()-obj.t:Infinity;
+      if(obj&&obj.d&&obj.d.ok&&obj.d.stats&&age<STALE_MAX){
+        latest=obj.d;
+        preloadSlide(latest);
+        if(age<TTL)needRevalidate=false;
+      }
+    }
   }catch(e){}
   function emit(d,fromCache){
     listeners.forEach(function(fn){try{fn(d,fromCache);}catch(e){}});
@@ -29,16 +51,16 @@
     failed=true;
     listeners.forEach(function(fn){try{fn(null,false,true);}catch(e){}});
   }
-  function accept(d){
+  function accept(d,save){
     if(!d||!d.ok||!d.stats){if(!latest)onFail();return;}
-    latest=d;done=true;
-    try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d}));}catch(e){}
-    emit(d,false);
+    latest=d;preloadSlide(d);
+    if(save!==false){done=true;try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d}));}catch(e){}}
+    emit(d,save===false);
   }
   function jsonp(){
     var cb='gdHomeCb_'+Date.now(),s=document.createElement('script'),settled=false;
     var tm=setTimeout(function(){if(settled)return;settled=true;s.remove();if(!latest)onFail();},9000);
-    window[cb]=function(d){if(settled)return;settled=true;clearTimeout(tm);s.remove();try{delete window[cb];}catch(e){}accept(d);};
+    window[cb]=function(d){if(settled)return;settled=true;clearTimeout(tm);s.remove();try{delete window[cb];}catch(e){}accept(d,true);};
     s.onerror=function(){if(settled)return;settled=true;clearTimeout(tm);s.remove();if(!latest)onFail();};
     s.src=API+'?action=publicHome&callback='+cb;document.head.appendChild(s);
   }
@@ -47,12 +69,19 @@
     if(latest){try{fn(latest,!done);}catch(e){}}
     else if(failed){try{fn(null,false,true);}catch(e){}}
   };
+  if(!needRevalidate&&!window.__gdHomeEarlyFetch)return;
   if(window.fetch){
+    if(!latest){
+      fetch(SNAPSHOT,{method:'GET',mode:'cors',credentials:'omit',cache:'default'})
+        .then(function(r){if(!r.ok)throw 0;return r.json();})
+        .then(function(d){if(!done&&d&&d.ok&&d.stats)accept(d,false);})
+        .catch(function(){});
+    }
     var p=window.__gdHomeEarlyFetch||fetch(API+'?action=publicHome',{method:'GET',mode:'cors',credentials:'omit',cache:'default'});
     window.__gdHomeEarlyFetch=null;
     p.then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-      .then(function(d){if(d&&d.ok&&d.stats)accept(d);else jsonp();})
-      .catch(jsonp);
+      .then(function(d){if(d&&d.ok&&d.stats)accept(d,true);else if(!latest)jsonp();})
+      .catch(function(){if(!latest)jsonp();});
   }else jsonp();
 })();
 
