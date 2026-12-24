@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v117 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v118 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=117
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=118
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -1410,7 +1410,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
 
 @media (prefers-reduced-motion:reduce){}
 
-/* ===== v117: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
+/* ===== v118: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
 html, body {
   overflow-x: clip !important;
 }
@@ -1669,7 +1669,7 @@ html body .godegan-shortcuts {
   }
 }
 
-/* ===== v117: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
+/* ===== v118: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
 /* Desktop default (>= 1024px) */
 html body .godegan-slider {
   height: clamp(420px, 58svh, 600px) !important;
@@ -1792,7 +1792,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v117: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
+/* ===== v118: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
 @media (min-width: 1024px) {
   html body .gd-footer .gd-footer-grid {
     align-items: stretch !important;
@@ -1832,7 +1832,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v117: Fix Hamburger <=1023px + HP Portrait 16:10 Slider + Tablet Portrait Footer Full-Width ===== */
+/* ===== v118: Fix Hamburger <=1023px + HP Portrait 16:10 Slider + Tablet Portrait Footer Full-Width ===== */
 @media (max-width: 1023px) {
   html body #gdHeader:not(#x):not(#y):not(#z) .blog-name,
   html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name {
@@ -1932,7 +1932,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v117: Hamburger Dropdown Tablet & Landscape 2-Column Grid (No Scroll Needed) ===== */
+/* ===== v118: Hamburger Dropdown Tablet & Landscape 2-Column Grid (No Scroll Needed) ===== */
 @media (min-width: 641px) and (max-width: 1023px) {
   html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .blog-name nav,
   html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .blog-name nav {
@@ -1994,7 +1994,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v117: Tablet Landscape (>=1024px) langsung 1 baris horizontal tanpa hamburger ===== */
+/* ===== v118: Tablet Landscape (>=1024px) langsung 1 baris horizontal tanpa hamburger ===== */
 @media (min-width: 1024px) {
   html body #gdHeader:not(#x):not(#y):not(#z) .blog-name .gd-nav-toggle,
   html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name .gd-nav-toggle {
@@ -2071,7 +2071,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v117: Floating Social Media FAB Speed-Dial ===== */
+/* ===== v118: Floating Social Media FAB Speed-Dial ===== */
 .gd-fab {
   position: fixed;
   right: 20px;
@@ -2220,5 +2220,45 @@ body.gd-modal-lock .gd-fab {
   .gd-fab-main,
   .gd-fab-ico {
     transition: none !important;
+  }
+}
+
+/* ===== v118: FAB Hubungi Kami (Pill desktop/tablet + bulat ikon gelembung chat di HP) ===== */
+.gd-fab-main {
+  width: auto !important;
+  min-width: 52px !important;
+  height: 52px !important;
+  padding: 0 18px 0 15px !important;
+  border-radius: 999px !important;
+  gap: 8px !important;
+}
+.gd-fab-main-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  line-height: 1;
+}
+.gd-fab.is-open .gd-fab-main {
+  width: 52px !important;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+.gd-fab.is-open .gd-fab-main-label {
+  display: none !important;
+}
+@media (max-width: 640px) {
+  .gd-fab-main {
+    width: 48px !important;
+    min-width: 48px !important;
+    height: 48px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+  .gd-fab-main-label {
+    display: none !important;
+  }
+  .gd-fab.is-open .gd-fab-main {
+    width: 48px !important;
   }
 }
