@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v114 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v115 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=114
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=115
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -1410,7 +1410,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
 
 @media (prefers-reduced-motion:reduce){}
 
-/* ===== v114: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
+/* ===== v115: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
 html, body {
   overflow-x: clip !important;
 }
@@ -1669,7 +1669,7 @@ html body .godegan-shortcuts {
   }
 }
 
-/* ===== v114: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
+/* ===== v115: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
 /* Desktop default (>= 1024px) */
 html body .godegan-slider {
   height: clamp(420px, 58svh, 600px) !important;
@@ -1792,7 +1792,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v114: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
+/* ===== v115: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
 @media (min-width: 1024px) {
   html body .gd-footer .gd-footer-grid {
     align-items: stretch !important;
@@ -1832,7 +1832,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v114: Fix Hamburger <=1199px + HP Portrait 16:10 Slider + Tablet Portrait Footer Full-Width ===== */
+/* ===== v115: Fix Hamburger <=1199px + HP Portrait 16:10 Slider + Tablet Portrait Footer Full-Width ===== */
 @media (max-width: 1199px) {
   html body #gdHeader:not(#x):not(#y):not(#z) .blog-name,
   html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name {
@@ -1929,5 +1929,67 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
   html body .gd-stats {
     margin-top: -18px !important;
+  }
+}
+
+/* ===== v115: Hamburger Dropdown Tablet & Landscape 2-Column Grid (No Scroll Needed) ===== */
+@media (min-width: 641px) and (max-width: 1199px) {
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .blog-name nav,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .blog-name nav {
+    max-height: calc(100svh - 72px) !important;
+    overflow-y: auto !important;
+    padding: 10px 0 12px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px 10px !important;
+    align-items: stretch !important;
+    width: 100% !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a {
+    height: 42px !important;
+    min-height: 42px !important;
+    padding: 0 14px !important;
+    font-size: 14.5px !important;
+    justify-content: flex-start !important;
+    background: #f6faf7 !important;
+    border: 1px solid #e3eee7 !important;
+    border-radius: 10px !important;
+    box-sizing: border-box !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-current:not(.nav-sis),
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a:not(.nav-sis):hover {
+    background: #e6f4eb !important;
+    border-color: #b7dec4 !important;
+    color: #14532d !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis {
+    grid-column: 1 / -1 !important;
+    justify-content: center !important;
+    margin: 4px 0 0 !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    background: #166534 !important;
+    border-color: #166534 !important;
+    color: #fff !important;
+  }
+}
+@media (max-width: 1199px) and (max-height: 540px) and (orientation: landscape) {
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 5px 8px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a {
+    height: 36px !important;
+    min-height: 36px !important;
+    padding: 0 10px !important;
+    font-size: 13px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis {
+    grid-column: 1 / -1 !important;
+    height: 38px !important;
+    min-height: 38px !important;
   }
 }
