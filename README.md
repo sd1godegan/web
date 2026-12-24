@@ -1,16 +1,16 @@
-# sd1godegan-web v113
+# sd1godegan-web v114
 
 Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR) untuk repository GitHub `sd1godegan/web`.
 
-## Isi Paket (Semua diselaraskan ke v113)
-- `base-legacy.css` — gaya dasar kompatibilitas Blogger (`?v=113`)
-- `theme.css` — gaya tema utama SD Negeri 1 Godegan (`?v=113`)
-- `app.js` — logika dinamis Beranda & cache SWR `gd_home_v1` / `gd_banners_v1` (`?v=113`)
-- `slide-1.webp` — foto utama Slide 1 Beranda (WebP 1024×576, `?v=113`)
+## Isi Paket (Semua diselaraskan ke v114)
+- `base-legacy.css` — gaya dasar kompatibilitas Blogger (`?v=114`)
+- `theme.css` — gaya tema utama SD Negeri 1 Godegan (`?v=114`)
+- `app.js` — logika dinamis Beranda & cache SWR `gd_home_v1` / `gd_banners_v1` (`?v=114`)
+- `slide-1.webp` — foto utama Slide 1 Beranda (WebP 1024×576, `?v=114`)
 - `logo-sd1godegan.webp` — logo resmi sekolah
-- `welcome.css` — gaya mandiri Layer 1 Welcome Page / Digital School Gateway (`?v=113`)
-- `welcome.js` — logika sambutan dinamis, jam digital WIB, motivasi, dan navigasi layanan (`?v=113`)
-- `welcome-preload.js` — silent preloader publik yang langsung mengisi cache `gd_home_v1` & `gd_banners_v1` (`?v=113`)
+- `welcome.css` — gaya mandiri Layer 1 Welcome Page / Digital School Gateway (`?v=114`)
+- `welcome.js` — logika sambutan dinamis, jam digital WIB, motivasi, dan navigasi layanan (`?v=114`)
+- `welcome-preload.js` — silent preloader publik yang langsung mengisi cache `gd_home_v1` & `gd_banners_v1` (`?v=114`)
 
 ## Cara Menguji Ulang Welcome Page
 Tambahkan `?welcome=1` atau `#welcome` pada halaman utama (`https://sd1godegan.sch.id/?welcome=1`).

@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v113 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version   : v114 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=113
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=114
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -13,7 +13,7 @@
 
 
 /* --- Module 1 (from XML L714) --- */
-/* v113: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
+/* v114: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
 (function(){
   if(!document.querySelector||location.pathname.indexOf('/p/')===0)return;
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
@@ -575,7 +575,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=113';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=114';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
@@ -654,32 +654,54 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',loadGodeganSlides);else loadGodeganSlides();
 })();
 
-/* --- Module 7 (from XML L2559) --- */
+/* --- Module 7 (v114: bulletproof hamburger toggle via delegation) --- */
 (function(){
-  var hdr=document.getElementById('gdHeader');
-  var btn=document.getElementById('gdNavToggle');
-  var nav=document.getElementById('gdPrimaryNav');
-  if(!hdr||!btn||!nav)return;
-  function setOpen(open){
-    hdr.classList.toggle('gd-nav-open',open);
-    btn.setAttribute('aria-expanded',open?'true':'false');
-    btn.setAttribute('aria-label',open?'Tutup menu navigasi':'Buka menu navigasi');
+  function getEls(){
+    return {
+      hdr: document.getElementById('gdHeader'),
+      btn: document.getElementById('gdNavToggle'),
+      nav: document.getElementById('gdPrimaryNav')
+    };
   }
-  btn.addEventListener('click',function(e){
-    e.stopPropagation();
-    setOpen(!hdr.classList.contains('gd-nav-open'));
+  function setOpen(open){
+    var e = getEls();
+    if(!e.hdr || !e.btn) return;
+    e.hdr.classList.toggle('gd-nav-open', open);
+    e.btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    e.btn.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+  }
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    if(!t || !t.closest) return;
+    var toggle = t.closest('#gdNavToggle, .gd-nav-toggle');
+    if(toggle){
+      ev.preventDefault();
+      ev.stopPropagation();
+      var e = getEls();
+      if(e.hdr) setOpen(!e.hdr.classList.contains('gd-nav-open'));
+      return;
+    }
+    var navLink = t.closest('#gdPrimaryNav a');
+    if(navLink){ setOpen(false); return; }
+    var e2 = getEls();
+    if(e2.hdr && e2.hdr.classList.contains('gd-nav-open') && !e2.hdr.contains(t)){
+      setOpen(false);
+    }
   });
-  nav.addEventListener('click',function(e){
-    if(e.target&&e.target.closest&&e.target.closest('a'))setOpen(false);
+  document.addEventListener('keydown', function(ev){
+    if(ev.key === 'Escape'){
+      var e = getEls();
+      if(e.hdr && e.hdr.classList.contains('gd-nav-open')){
+        setOpen(false);
+        if(e.btn) e.btn.focus();
+      }
+    }
   });
-  document.addEventListener('click',function(e){
-    if(hdr.classList.contains('gd-nav-open')&&!hdr.contains(e.target))setOpen(false);
-  });
-  document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'&&hdr.classList.contains('gd-nav-open')){setOpen(false);btn.focus();}
-  });
-  window.addEventListener('resize',function(){
-    if(window.innerWidth>=1200&&hdr.classList.contains('gd-nav-open'))setOpen(false);
+  window.addEventListener('resize', function(){
+    if(window.innerWidth >= 1200){
+      var e = getEls();
+      if(e.hdr && e.hdr.classList.contains('gd-nav-open')) setOpen(false);
+    }
   });
 })();
 
