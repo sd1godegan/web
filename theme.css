@@ -1226,10 +1226,10 @@ html body .gd-ver,html body .theme-build-version{display:none!important}
    ========================================================================== */
 /* v80: gambar slider memakai elemen img no-referrer agar foto Google Drive selalu tampil tanpa blokir 403 */
 /* v81: percepat tampil gambar slider dengan preload head, fetchpriority high, w1200, dan shimmer halus di slider dan transisi halus saat gambar asli siap */
-html body .godegan-slider{background:#eef4f0!important;animation:none!important}
-.godegan-slider:not(.gd-img-ready)::before{content:"";position:absolute;top:50%;left:50%;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:2.5px solid rgba(22,101,52,.18);border-top-color:#166534;animation:gdSlideSpin .75s linear infinite;z-index:2;pointer-events:none}
-@keyframes gdSlideSpin{to{transform:rotate(360deg)}}
-html body .godegan-slider.gd-img-ready{animation:none!important;background:#eef4f0!important}
+html body .godegan-slider{background-color:#123d2a;animation:none!important}
+
+
+html body .godegan-slider.gd-img-ready{animation:none!important;background-color:#123d2a}
 
 html body .godegan-slider:not(.gd-real-slides) .godegan-slide{background-image:none!important;background-color:transparent!important}
 html body .godegan-slider .godegan-slides{position:absolute!important;inset:0!important;overflow:hidden!important}
@@ -1408,4 +1408,4 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
   }
 }
 
-@media (prefers-reduced-motion:reduce){.godegan-slider:not(.gd-img-ready)::before{animation:none!important}}
+@media (prefers-reduced-motion:reduce){}

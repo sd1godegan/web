@@ -1,4 +1,4 @@
-/* SD Negeri 1 Godegan — Welcome Page (Digital School Gateway) · v107 */
+/* SD Negeri 1 Godegan — Welcome Page (Digital School Gateway) · v109 */
 (function () {
   'use strict';
   var SEEN_KEY = 'gd_welcome_seen_v1';

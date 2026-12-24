@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v107 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version   : v109 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=107
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=109
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -13,7 +13,7 @@
 
 
 /* --- Module 1 (from XML L714) --- */
-/* v107: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
+/* v109: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
 (function(){
   if(!document.querySelector||location.pathname.indexOf('/p/')===0)return;
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
