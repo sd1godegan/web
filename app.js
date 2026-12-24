@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v115 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version   : v117 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=115
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=117
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -13,7 +13,7 @@
 
 
 /* --- Module 1 (from XML L714) --- */
-/* v115: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
+/* v117: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
 (function(){
   if(!document.querySelector||location.pathname.indexOf('/p/')===0)return;
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
@@ -575,7 +575,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=115';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=117';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
@@ -654,7 +654,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',loadGodeganSlides);else loadGodeganSlides();
 })();
 
-/* --- Module 7 (v115: bulletproof hamburger toggle via delegation) --- */
+/* --- Module 7 (v117: bulletproof hamburger toggle via delegation) --- */
 (function(){
   function getEls(){
     return {
@@ -698,7 +698,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     }
   });
   window.addEventListener('resize', function(){
-    if(window.innerWidth >= 1200){
+    if(window.innerWidth >= 1024){
       var e = getEls();
       if(e.hdr && e.hdr.classList.contains('gd-nav-open')) setOpen(false);
     }
@@ -777,5 +777,45 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       .finally(function(){
         btn.disabled=false;btn.textContent='Kirim Saran';
       });
+  });
+})();
+
+/* --- Module 10 (v117: Floating Social Media FAB Speed-Dial) --- */
+(function(){
+  function setFab(open){
+    var wrap = document.getElementById('gdFab');
+    var btn = document.getElementById('gdFabBtn');
+    if(!wrap || !btn) return;
+    wrap.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Tutup menu media sosial' : 'Buka menu media sosial');
+  }
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    if(!t || !t.closest) return;
+    var btn = t.closest('#gdFabBtn');
+    if(btn){
+      ev.preventDefault();
+      ev.stopPropagation();
+      var wrap = document.getElementById('gdFab');
+      if(wrap) setFab(!wrap.classList.contains('is-open'));
+      return;
+    }
+    var item = t.closest('.gd-fab-item');
+    if(item){ setFab(false); return; }
+    var wrap2 = document.getElementById('gdFab');
+    if(wrap2 && wrap2.classList.contains('is-open') && !wrap2.contains(t)){
+      setFab(false);
+    }
+  });
+  document.addEventListener('keydown', function(ev){
+    if(ev.key === 'Escape'){
+      var wrap = document.getElementById('gdFab');
+      var btn = document.getElementById('gdFabBtn');
+      if(wrap && wrap.classList.contains('is-open')){
+        setFab(false);
+        if(btn) btn.focus();
+      }
+    }
   });
 })();

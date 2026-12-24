@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v115 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v117 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=115
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=117
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-24
    --------------------------------------------------------------------------
@@ -461,7 +461,7 @@ body .page,body .page_body,body .page_body .centered{margin-top:0!important;padd
 #gdHeader:not(#x):not(#y) .godegan-primary-nav a.nav-sis{margin-left:auto!important;padding:0 16px!important}
 /* v60: tombol hamburger mobile dan panel dropdown modern */
 #gdHeader:not(#x):not(#y) .gd-nav-toggle{display:none!important}
-@media(max-width:1199px){
+@media(max-width:1023px){
 #gdHeader:not(#x):not(#y) .centered-top{padding:8px 16px!important}
 #gdHeader:not(#x):not(#y) .blog-name{flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;justify-content:space-between!important;gap:8px 12px!important;min-height:58px!important}
 #gdHeader:not(#x):not(#y) #header{flex:1 1 auto!important;min-width:0!important;max-width:calc(100% - 56px)!important}
@@ -1357,7 +1357,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
   z-index:1!important;
   pointer-events:none;
 }
-@media(max-width:1199px){
+@media(max-width:1023px){
   html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open nav{
     max-height:calc(100vh - 68px)!important;
     overflow-y:auto!important;
@@ -1410,7 +1410,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
 
 @media (prefers-reduced-motion:reduce){}
 
-/* ===== v115: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
+/* ===== v117: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
 html, body {
   overflow-x: clip !important;
 }
@@ -1669,7 +1669,7 @@ html body .godegan-shortcuts {
   }
 }
 
-/* ===== v115: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
+/* ===== v117: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
 /* Desktop default (>= 1024px) */
 html body .godegan-slider {
   height: clamp(420px, 58svh, 600px) !important;
@@ -1792,7 +1792,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v115: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
+/* ===== v117: Equal-height Footer Columns on Desktop (Lokasi & Kritik Saran sejajar kolom Brand) ===== */
 @media (min-width: 1024px) {
   html body .gd-footer .gd-footer-grid {
     align-items: stretch !important;
@@ -1832,8 +1832,8 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v115: Fix Hamburger <=1199px + HP Portrait 16:10 Slider + Tablet Portrait Footer Full-Width ===== */
-@media (max-width: 1199px) {
+/* ===== v117: Fix Hamburger <=1023px + HP Portrait 16:10 Slider + Tablet Portrait Footer Full-Width ===== */
+@media (max-width: 1023px) {
   html body #gdHeader:not(#x):not(#y):not(#z) .blog-name,
   html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name {
     display: flex !important;
@@ -1932,8 +1932,8 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
   }
 }
 
-/* ===== v115: Hamburger Dropdown Tablet & Landscape 2-Column Grid (No Scroll Needed) ===== */
-@media (min-width: 641px) and (max-width: 1199px) {
+/* ===== v117: Hamburger Dropdown Tablet & Landscape 2-Column Grid (No Scroll Needed) ===== */
+@media (min-width: 641px) and (max-width: 1023px) {
   html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .blog-name nav,
   html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .blog-name nav {
     max-height: calc(100svh - 72px) !important;
@@ -1975,7 +1975,7 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
     color: #fff !important;
   }
 }
-@media (max-width: 1199px) and (max-height: 540px) and (orientation: landscape) {
+@media (max-width: 1023px) and (max-height: 540px) and (orientation: landscape) {
   html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav {
     display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
@@ -1991,5 +1991,234 @@ html body .godegan-slider.gd-real-slides .godegan-slide-content p {
     grid-column: 1 / -1 !important;
     height: 38px !important;
     min-height: 38px !important;
+  }
+}
+
+/* ===== v117: Tablet Landscape (>=1024px) langsung 1 baris horizontal tanpa hamburger ===== */
+@media (min-width: 1024px) {
+  html body #gdHeader:not(#x):not(#y):not(#z) .blog-name .gd-nav-toggle,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name .gd-nav-toggle {
+    display: none !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .blog-name,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .blog-name #header,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name #header {
+    flex: 0 0 auto !important;
+    max-width: none !important;
+    order: 0 !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .blog-name nav,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z) .blog-name nav {
+    display: block !important;
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    order: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    height: 52px !important;
+    min-height: 52px !important;
+  }
+}
+
+/* Ruang presisi khusus tablet landscape & laptop kecil (1024px - 1199px) agar 1 baris rapi tanpa sesak */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  html body #gdHeader:not(#x):not(#y):not(#z) .centered-top {
+    padding: 0 18px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .blog-name {
+    gap: 14px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .header-widget {
+    padding-left: 50px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .Header h1 {
+    font-size: 16.5px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .Header p {
+    font-size: 9.5px !important;
+    letter-spacing: 0.2px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav {
+    gap: 1px !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav a {
+    padding: 0 7px !important;
+    font-size: 13px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    white-space: nowrap !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav a.nav-sis {
+    margin-left: auto !important;
+    padding: 0 12px !important;
+    font-size: 12.5px !important;
+    height: 38px !important;
+  }
+}
+
+/* ===== v117: Floating Social Media FAB Speed-Dial ===== */
+.gd-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 750;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  pointer-events: none;
+}
+html.gd-modal-lock .gd-fab,
+body.gd-modal-lock .gd-fab {
+  opacity: 0;
+  pointer-events: none !important;
+  visibility: hidden;
+}
+.gd-fab-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+.gd-fab.is-open .gd-fab-list {
+  pointer-events: auto;
+}
+.gd-fab-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none !important;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px) scale(0.86);
+  transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.gd-fab.is-open .gd-fab-item {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+.gd-fab.is-open .gd-fab-item:nth-child(4) { transition-delay: 0.02s; }
+.gd-fab.is-open .gd-fab-item:nth-child(3) { transition-delay: 0.06s; }
+.gd-fab.is-open .gd-fab-item:nth-child(2) { transition-delay: 0.1s; }
+.gd-fab.is-open .gd-fab-item:nth-child(1) { transition-delay: 0.14s; }
+.gd-fab-label {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #103d27;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(16, 61, 39, 0.22);
+}
+.gd-fab-ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.gd-fab-item:hover .gd-fab-ico,
+.gd-fab-item:focus-visible .gd-fab-ico {
+  transform: scale(1.08);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.24);
+}
+.gd-fab-ico svg {
+  width: 21px;
+  height: 21px;
+  display: block;
+}
+.gd-fab-ico.is-wa { background: #16a34a; }
+.gd-fab-ico.is-ig { background: linear-gradient(135deg, #f58529 0%, #dd2a7b 52%, #8134af 100%); }
+.gd-fab-ico.is-yt { background: #dc2626; }
+.gd-fab-ico.is-mail { background: #14532d; }
+
+.gd-fab-main {
+  pointer-events: auto;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid #eab308;
+  background: #166534;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(16, 61, 39, 0.34);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.gd-fab-main:hover,
+.gd-fab-main:focus-visible {
+  background: #14532d;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(16, 61, 39, 0.38);
+  outline: none;
+}
+.gd-fab-main svg {
+  width: 23px;
+  height: 23px;
+  display: block;
+}
+.gd-fab-main .gd-fab-close { display: none; }
+.gd-fab.is-open .gd-fab-main {
+  background: #eab308;
+  border-color: #14532d;
+  color: #103d27;
+}
+.gd-fab.is-open .gd-fab-main .gd-fab-open { display: none; }
+.gd-fab.is-open .gd-fab-main .gd-fab-close { display: block; }
+
+@media (max-width: 640px) {
+  .gd-fab {
+    right: 16px;
+    bottom: 16px;
+    gap: 8px;
+  }
+  .gd-fab-main {
+    width: 48px;
+    height: 48px;
+  }
+  .gd-fab-ico {
+    width: 42px;
+    height: 42px;
+  }
+  .gd-fab-label {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gd-fab-item,
+  .gd-fab-main,
+  .gd-fab-ico {
+    transition: none !important;
   }
 }
