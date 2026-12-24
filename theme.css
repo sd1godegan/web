@@ -1,10 +1,10 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version   : v105 (Fase 3 — Design Tokens & !important Cleanup)
+   Version   : v112 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=94
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=112
    Site      : https://sd1godegan.sch.id
-   Updated   : 2026-12-23
+   Updated   : 2026-12-24
    --------------------------------------------------------------------------
    Architecture Notes (Phase 1):
    - Cascade layers declared upfront for Phase 2 !important cleanup.
@@ -1410,7 +1410,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
 
 @media (prefers-reduced-motion:reduce){}
 
-/* ===== v111: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
+/* ===== v112: Responsive Beranda (HP/Tablet/Desktop), Zero Overlap, Akreditasi A & Jam Layanan TU ===== */
 html, body {
   overflow-x: clip !important;
 }
@@ -1669,7 +1669,7 @@ html body .godegan-shortcuts {
   }
 }
 
-/* ===== v111: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
+/* ===== v112: Proporsi Slider Desktop / Tablet / HP Portrait / HP Landscape + Balanced Typography ===== */
 /* Desktop default (>= 1024px) */
 html body .godegan-slider {
   height: clamp(420px, 58svh, 600px) !important;
