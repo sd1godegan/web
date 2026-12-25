@@ -1,10 +1,10 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version   : v118 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version : v120 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=118
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=120
    Site      : https://sd1godegan.sch.id
-   Updated   : 2026-12-24
+   Updated   : 2026-12-25
    --------------------------------------------------------------------------
    Loaded with defer right before </body> so HTML parses without blocking.
    Uses early parallel fetch window.__gdHomeEarlyFetch initiated in <head>.
@@ -13,7 +13,7 @@
 
 
 /* --- Module 1 (from XML L714) --- */
-/* v118: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
+/* v120: Beranda cepat — stale-while-revalidate 24 jam + snapshot home.json GitHub Pages + preload foto slide 1 + fallback JSONP */
 (function(){
   if(!document.querySelector||location.pathname.indexOf('/p/')===0)return;
   var API='https://script.google.com/macros/s/AKfycbykLU92VwPj4hzSHx1M9pyarGMqMraD5vmTljvRWy1Q70PsQ6iF0rF_MHkh4ghOjfw/exec';
@@ -575,7 +575,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=118';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=120';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
@@ -654,7 +654,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',loadGodeganSlides);else loadGodeganSlides();
 })();
 
-/* --- Module 7 (v118: bulletproof hamburger toggle via delegation) --- */
+/* --- Module 7 (v120: bulletproof hamburger toggle via delegation) --- */
 (function(){
   function getEls(){
     return {
@@ -780,7 +780,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   });
 })();
 
-/* --- Module 10 (v118: Floating Social Media FAB Speed-Dial) --- */
+/* --- Module 10 (v120: Floating Social Media FAB Speed-Dial) --- */
 (function(){
   function setFab(open){
     var wrap = document.getElementById('gdFab');

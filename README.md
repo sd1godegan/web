@@ -1,23 +1,21 @@
-# sd1godegan-web v119
+# sd1godegan-web v121
 
-Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR) untuk repository GitHub `sd1godegan/web`.
+Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR), dibangun dari seluruh aset v120 dengan revisi tampilan tombol media sosial.
 
-## Isi Paket (Pembaruan terarah v119 (perapian FAB); modul lain tetap pada versi fungsional v118)
-- `base-legacy.css` — gaya dasar kompatibilitas Blogger (`?v=118`)
-- `theme.css` — gaya tema utama SD Negeri 1 Godegan (`?v=118`)
-- `app.js` — logika dinamis Beranda & cache SWR `gd_home_v1` / `gd_banners_v1` (`?v=118`)
-- `slide-1.webp` — foto utama Slide 1 Beranda (WebP 1024×576, `?v=118`)
-- `logo-sd1godegan.webp` — logo resmi sekolah
-- `welcome.css` — gaya mandiri Layer 1 Welcome Page / Digital School Gateway (`?v=118`)
-- `welcome.js` — logika sambutan dinamis, jam digital WIB, motivasi, dan navigasi layanan (`?v=118`)
-- `welcome-preload.js` — silent preloader publik yang langsung mengisi cache `gd_home_v1` & `gd_banners_v1` (`?v=118`)
+## Isi Paket
+- `base-legacy.css` — dipertahankan dari v120.
+- `theme.css` — gaya tema utama, termasuk perbaikan tombol media sosial v121.
+- `app.js` — dipertahankan identik dari v120.
+- `welcome.css` — dipertahankan identik dari v120.
+- `welcome.js` — dipertahankan identik dari v120.
+- `welcome-preload.js` — dipertahankan identik dari v120.
+- `home.json`, `slide-1.webp`, `logo-sd1godegan.webp` — dipertahankan dari v120.
 
-## Cara Menguji Ulang Welcome Page
-Tambahkan `?welcome=1` atau `#welcome` pada halaman utama (`https://sd1godegan.sch.id/?welcome=1`).
+## Perbaikan v121
+- Desktop: tombol utama lebar 158 px dan label satu baris.
+- HP: tombol utama bulat 50 × 50 px.
+- Posisi tombol disesuaikan dengan jarak tepi dan safe area perangkat.
+- Fungsi JavaScript menu media sosial tetap menggunakan `app.js` v120 tanpa perubahan.
 
-- `home.json`: Snapshot statis opsional Beranda cepat (jalankan menu Sheets **WEBSITE SDN 1 GODEGAN → Ekspor home.json (Beranda Cepat)** lalu tempel isinya ke `home.json`).
 
-
-## Perubahan v119
-- Perbaikan tombol floating `Hubungi Kami`: kapsul desktop satu baris, tombol ikon bulat di HP, posisi aman, dan batas lebar label diperkuat agar tidak terbungkus vertikal.
-- `app.js` dan modul lain tetap menggunakan v118; hanya `theme.css` yang diperbarui. Tema Blogger perlu memanggil `theme.css?v=119`.
+Versi v122: navigasi tablet landscape menggunakan hamburger dengan menu grid tiga kolom; tablet portrait dua kolom. Menu tampil penuh tanpa scroll horizontal maupun scroll internal. Desktop mulai 1280px. Fitur JavaScript dan aset v121 dipertahankan.
