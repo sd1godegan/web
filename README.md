@@ -1,6 +1,6 @@
-# sd1godegan-web v121
+# sd1godegan-web v131
 
-Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR), dibangun dari seluruh aset v120 dengan revisi tampilan tombol media sosial.
+Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR), dibangun dari seluruh aset v131 dengan revisi tampilan tombol media sosial.
 
 ## Isi Paket
 - `base-legacy.css` — dipertahankan dari v120.

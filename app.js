@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version : v120 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version : v131 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=120
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=131
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-25
    --------------------------------------------------------------------------
@@ -592,7 +592,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=120';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=131';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
