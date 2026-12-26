@@ -19,3 +19,8 @@ Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR), dibangun dari 
 
 
 Versi v122: navigasi tablet landscape menggunakan hamburger dengan menu grid tiga kolom; tablet portrait dua kolom. Menu tampil penuh tanpa scroll horizontal maupun scroll internal. Desktop mulai 1280px. Fitur JavaScript dan aset v121 dipertahankan.
+
+
+## v127
+- Header 3-zona (Logo+Judul kiri, 5 menu tengah dengan dropdown submenu, tombol kanan SPMB).
+- File `home.json` sengaja tidak disertakan agar data live di GitHub Pages tidak tertimpa.
