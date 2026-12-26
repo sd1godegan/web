@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version : v131 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version : v132 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=131
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=132
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-25
    --------------------------------------------------------------------------
@@ -398,7 +398,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     else {var ph=node('div','live-card-noimage',type==='berita'?'BERITA SEKOLAH':type==='galeri'?'GALERI KEGIATAN':'PRESTASI MURID');a.appendChild(ph);}
     var body=node('div','live-card-body'),meta='',title=text(item.judul||'Informasi sekolah'),desc='';
     if(type==='berita'){meta=dateParts(item.tanggal_terbit).label+(item.kategori?' · '+text(item.kategori):'');desc=text(item.ringkasan||'');}
-    if(type==='galeri'){var _cnt=Number(item._foto_count||1);meta=dateParts(item.tanggal_kegiatan).label+' · '+_cnt+' foto';title=text(item.album||item.judul||'Dokumentasi sekolah');desc=text(item.deskripsi||('Kumpulan dokumentasi kegiatan sekolah ('+_cnt+' foto).'));}
+    if(type==='galeri'){var _cnt=Number(item._foto_count||1);meta=dateParts(item.tanggal_kegiatan).label+' · '+_cnt+' foto';title=text(item.album||item.judul||'Dokumentasi sekolah');var _rawD=text(item.deskripsi||'').trim();if(/^album\s*:/i.test(_rawD))_rawD='';desc=_rawD||('Kumpulan dokumentasi kegiatan sekolah ('+_cnt+' foto).');}
     if(type==='prestasi'){meta=[text(item.tingkat),text(item.kategori),text(item.tahun)].filter(Boolean).join(' · ');desc=text(item.keterangan||item.nama_penerima||'');}
     body.appendChild(node('div','live-card-meta',meta));
     body.appendChild(node('h3','live-card-title',title));
@@ -422,7 +422,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     if(type==='galeri'){
       var _gMap={},_gList=[];
       (items||[]).forEach(function(g){
-        var _key=text(g.album||'').trim().toLowerCase()||text(g.id||g.judul||Math.random());
+        var _key=text(g.album||'').trim().toLowerCase()||text(g.judul||'').trim().toLowerCase()||text(g.id||Math.random());
         if(!_gMap[_key]){
           var _copy={};
           for(var _k in g){if(Object.prototype.hasOwnProperty.call(g,_k))_copy[_k]=g[_k];}
@@ -592,7 +592,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=131';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=132';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
