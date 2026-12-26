@@ -398,7 +398,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     else {var ph=node('div','live-card-noimage',type==='berita'?'BERITA SEKOLAH':type==='galeri'?'GALERI KEGIATAN':'PRESTASI MURID');a.appendChild(ph);}
     var body=node('div','live-card-body'),meta='',title=text(item.judul||'Informasi sekolah'),desc='';
     if(type==='berita'){meta=dateParts(item.tanggal_terbit).label+(item.kategori?' · '+text(item.kategori):'');desc=text(item.ringkasan||'');}
-    if(type==='galeri'){meta=dateParts(item.tanggal_kegiatan).label+(item.album?' · '+text(item.album):'');desc=text(item.deskripsi||'');}
+    if(type==='galeri'){var _cnt=Number(item._foto_count||1);meta=dateParts(item.tanggal_kegiatan).label+' · '+_cnt+' foto';title=text(item.album||item.judul||'Dokumentasi sekolah');desc=text(item.deskripsi||('Kumpulan dokumentasi kegiatan sekolah ('+_cnt+' foto).'));}
     if(type==='prestasi'){meta=[text(item.tingkat),text(item.kategori),text(item.tahun)].filter(Boolean).join(' · ');desc=text(item.keterangan||item.nama_penerima||'');}
     body.appendChild(node('div','live-card-meta',meta));
     body.appendChild(node('h3','live-card-title',title));
@@ -419,6 +419,23 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   function render(type,items){
     var target=document.getElementById('live-'+type);if(!target)return;
     target.textContent='';
+    if(type==='galeri'){
+      var _gMap={},_gList=[];
+      (items||[]).forEach(function(g){
+        var _key=text(g.album||'').trim().toLowerCase()||text(g.id||g.judul||Math.random());
+        if(!_gMap[_key]){
+          var _copy={};
+          for(var _k in g){if(Object.prototype.hasOwnProperty.call(g,_k))_copy[_k]=g[_k];}
+          _copy._foto_count=1;
+          _gMap[_key]=_copy;
+          _gList.push(_copy);
+        }else{
+          _gMap[_key]._foto_count+=1;
+          if(!_gMap[_key].gambar_url&&g.gambar_url)_gMap[_key].gambar_url=g.gambar_url;
+        }
+      });
+      items=_gList.slice(0,3);
+    }
     if(type==='agenda'){
       var now=new Date();now.setHours(0,0,0,0);
       items=(items||[]).filter(function(x){var e=new Date(x.tanggal_selesai||x.tanggal_mulai);e.setHours(0,0,0,0);return e>=now;})
@@ -443,12 +460,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function cleanup(){clearTimeout(timer);if(script.parentNode)script.parentNode.removeChild(script);try{delete window[cb];}catch(e){window[cb]=undefined;}}
     window[cb]=function(data){if(done)return;done=true;cleanup();onOk(data);};
     script.onerror=function(){if(done)return;done=true;cleanup();onErr('network');};
-    script.src=API+'?action=publicList&type='+encodeURIComponent(type)+'&limit='+({agenda:120,berita:4}[type]||3)+'&sort='+(type==='agenda'?'asc':'desc')+'&callback='+cb;
+    script.src=API+'?action=publicList&type='+encodeURIComponent(type)+'&limit='+({agenda:120,berita:4,galeri:30}[type]||3)+'&sort='+(type==='agenda'?'asc':'desc')+'&callback='+cb;
     document.head.appendChild(script);
   }
   function load(type,attempt){
     var target=document.getElementById('live-'+type);if(!target)return;
-    var url=API+'?action=publicList&type='+encodeURIComponent(type)+'&limit='+({agenda:120,berita:4}[type]||3)+'&sort='+(type==='agenda'?'asc':'desc');
+    var url=API+'?action=publicList&type='+encodeURIComponent(type)+'&limit='+({agenda:120,berita:4,galeri:30}[type]||3)+'&sort='+(type==='agenda'?'asc':'desc');
     var tryNo=attempt||0;
     function handleOk(data){
       if(!data||data.ok!==true){target.textContent='';target.appendChild(node('div','live-error','Data belum tersedia.'));return;}
