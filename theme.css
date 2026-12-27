@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v146 (Fase 3 — Design Tokens & !important Cleanup)
+   Version : v150 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=146
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=150
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-27
    --------------------------------------------------------------------------
@@ -683,7 +683,7 @@ html body .gd-stats{display:flex;flex-wrap:wrap;justify-content:center;width:100
 /* ==========================================================================
    4. Home Hero Slider & Stats Overlay
    ========================================================================== */
-/* v52: kartu angka menumpang di slider */
+/* v56: kartu angka menumpang di slider */
 /* v74: kotak statistik dirampingkan (horizontal kompak di desktop) */
 html body .gd-stats{position:relative;z-index:8;width:auto;max-width:none;margin:-48px 18px 26px;padding:8px 12px;gap:6px;border:0;border-radius:18px;box-shadow:0 12px 30px rgba(17,58,38,.14);box-sizing:border-box}
 html body .gd-stats:empty{display:none}
@@ -705,7 +705,7 @@ html body .godegan-slider .godegan-slider-bottom{bottom:64px!important}
   html body .godegan-slider .godegan-slider-bottom{bottom:44px!important}
 }
 
-/* v53: footer sekolah */
+/* v56: footer sekolah */
 html body .page_body #footer,html body .theme-build-version{display:none!important}
 body{overflow-x:clip!important}
 html body .gd-footer{width:100vw;margin:40px 0 0 calc(50% - 50vw);background:var(--gd-emerald-900);border-top:6px solid var(--gd-gold-400);color:#d5e6da;text-align:left;box-sizing:border-box;padding:40px max(20px,calc(50vw - 560px)) 18px}
@@ -1267,8 +1267,8 @@ html body #godegan-live-content{grid-template-columns:minmax(0,2fr) minmax(0,1fr
 html body #godegan-live-content #section-berita{grid-column:1;grid-row:1;display:flex;flex-direction:column;height:100%;box-sizing:border-box}
 html body #godegan-live-content #section-berita #live-berita{flex:1;align-items:stretch}
 html body #godegan-live-content #section-agenda{grid-column:2;grid-row:1;order:0;display:flex;flex-direction:column;height:100%;box-sizing:border-box}
-html body #godegan-live-content #section-agenda #live-agenda{flex:1;justify-content:space-between}
-html body #godegan-live-content #section-agenda .agenda-card{flex:1;align-items:center}
+html body #godegan-live-content #section-agenda #live-agenda{flex:0 0 auto;justify-content:flex-start}
+html body #godegan-live-content #section-agenda .agenda-card{flex:0 0 auto;align-items:center}
 html body #godegan-live-content #section-galeri,html body #godegan-live-content #section-prestasi{grid-column:1/-1}
 html body #godegan-live-content #live-berita{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 html body #godegan-live-content #section-agenda .live-heading{display:block}
@@ -3106,7 +3106,7 @@ html[data-page="spmb"] :is(.post,.post-outer,.post-outer-container,.post-body,.i
   }
 }
 
-/* === v146 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
+/* === v150 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
 html body #gdHeader:not(#x):not(#y):not(#z) .nav-sis-mobile,
 html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile,
 html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile {
@@ -3198,3 +3198,8 @@ html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-
     align-items: stretch !important;
   }
 }
+
+/* v150 Fix: Prevent single homepage Agenda card from stretching vertically */
+html body #godegan-live-content #section-agenda #live-agenda{flex:0 0 auto!important;justify-content:flex-start!important;gap:12px!important}
+html body #godegan-live-content #section-agenda .agenda-card{flex:0 0 auto!important;align-items:center!important;height:auto!important}
+html body #godegan-live-content #section-agenda .agenda-date{flex:0 0 60px!important;min-width:60px!important;align-self:center!important;padding:6px 4px!important}

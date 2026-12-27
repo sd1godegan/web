@@ -1,4 +1,4 @@
-/* SD Negeri 1 Godegan | Unified UI Stylesheet (sd-ui.css v146) | Updated: 2026-12-27 */
+/* SD Negeri 1 Godegan | Unified UI Stylesheet (sd-ui.css v150) | Updated: 2026-12-27 */
 
 /* --- Extracted from halaman_profil.html --- */
 #gd-page{--em:#166534;--em-d:#14532d;--em-s:#eef7f1;--gd:#eab308;--gd-s:#fef9c3;--ink:#123e2b;--mut:#5b695f;--line:#dbe6de;--bg:#f6faf7;font-family:inherit;color:var(--ink);max-width:1080px;margin:0 auto;padding:0 16px 40px;box-sizing:border-box}
@@ -1811,9 +1811,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 
 /* ==========================================================================
    SD Negeri 1 Godegan — Global UI Design System
-   Version : v146 (Redesign Tahap 1 — Compact Bright Hero, 1240px Layout)
+   Version : v150 (Redesign Tahap 1 — Compact Bright Hero, 1240px Layout)
    Repo    : https://github.com/sd1godegan/web
-   Live URL: https://sd1godegan.github.io/web/sd-ui.css?v=146
+   Live URL: https://sd1godegan.github.io/web/sd-ui.css?v=150
    Site    : https://sd1godegan.sch.id
    Updated : 2026-12-27
    ========================================================================== */
@@ -1871,7 +1871,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=146') center/cover no-repeat;
+  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=150') center/cover no-repeat;
   border: 1px solid var(--sd-line);
   box-shadow: var(--sd-sh);
 }
@@ -2520,7 +2520,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 
 
 /* =========================================================
-   3b. AGENDA 2-KOLOM + KALENDER BULANAN (v146)
+   3b. AGENDA 2-KOLOM + KALENDER BULANAN (v150)
    ========================================================= */
 #gd-page.sd-ui .sd-ag-layout {
   display: grid;
@@ -2722,7 +2722,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 
 
 /* =========================================================
-   3c. AGENDA 2-MODE SWITCHER + EMPTY DAY NOTE (v146)
+   3c. AGENDA 2-MODE SWITCHER + EMPTY DAY NOTE (v150)
    ========================================================= */
 #gd-page.sd-ui .sd-ag-headbar {
   display: flex;
@@ -2792,7 +2792,7 @@ html body #gd-page.sd-ui .sd-ag-row h3.sd-ag-title {
 
 
 /* =========================================================
-   1b. GURU & STAF — KARTU POTRET ALA SDN 4 WATES (v146)
+   1b. GURU & STAF — KARTU POTRET ALA SDN 4 WATES (v150)
    Rasio 4:5 (tengah-tengah antara 1:1 dan 4:6/2:3) + object-position: center top
    ========================================================= */
 #gd-page.sd-ui .sd-staff-grid {
@@ -2877,7 +2877,7 @@ html body #gd-page.sd-ui .sd-ag-row h3.sd-ag-title {
 
 
 /* =========================================================
-   1c. GURU & STAF — LIGHT SLIDE MODAL (v146)
+   1c. GURU & STAF — LIGHT SLIDE MODAL (v150)
    ========================================================= */
 #sd-staff-modal .sd-modal {
   max-width: 420px;
@@ -2987,7 +2987,7 @@ html body #gd-page.sd-ui .sd-ag-row h3.sd-ag-title {
 
 
 /* =========================================================
-   5. LIGHT MODAL STAGE UNTUK FASILITAS & SHARED MODAL (v146)
+   5. LIGHT MODAL STAGE UNTUK FASILITAS & SHARED MODAL (v150)
    ========================================================= */
 .sd-modal-stage {
   background: #f4f8f5;
@@ -2999,7 +2999,7 @@ html body #gd-page.sd-ui .sd-ag-row h3.sd-ag-title {
 }
 
 /* =========================================================
-   6. UNIFIED PROPORTIONAL HARMONIZATION — SEMUA 17 HALAMAN (v146)
+   6. UNIFIED PROPORTIONAL HARMONIZATION — SEMUA 17 HALAMAN (v150)
    Lebar seragam 1240px + hero cerah ringkas + nol garis bawah
    ========================================================= */
 html body #gd-page:not(#x):not(#y) {
@@ -3028,7 +3028,7 @@ html body #gdPubApp .gd-pub-hero {
   display: flex !important;
   flex-direction: column !important;
   justify-content: center !important;
-  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=146') center/cover no-repeat !important;
+  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=150') center/cover no-repeat !important;
   border: 1px solid #e2ebe5 !important;
   box-shadow: 0 2px 10px rgba(15, 51, 32, 0.05) !important;
   text-align: left !important;
@@ -3140,7 +3140,7 @@ html body #gd-skm-shell a, html body #gd-skm-shell a:hover {
 
 
 /* =====================================================================
- * SD Negeri 1 Godegan | Unified Clean Light Harmonization (sd-ui.css v146)
+ * SD Negeri 1 Godegan | Unified Clean Light Harmonization (sd-ui.css v150)
  * Applied identically across all 17 Blogger pages (0 local <style> blocks)
  * Updated: 2026-12-27
  * ===================================================================== */
@@ -3174,7 +3174,7 @@ html body #gd-skm-shell a, html body #gd-skm-shell a:hover {
   box-shadow: 0 2px 10px rgba(16, 61, 39, .04) !important;
   background-image:
     linear-gradient(95deg, rgba(255,255,255,.96) 0%, rgba(244,250,246,.84) 48%, rgba(241,247,243,.30) 100%),
-    url('https://sd1godegan.github.io/web/slide-1.webp?v=146') !important;
+    url('https://sd1godegan.github.io/web/slide-1.webp?v=150') !important;
   background-size: cover !important;
   background-position: center 42% !important;
   color: #18261e !important;
