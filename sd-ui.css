@@ -1,4 +1,4 @@
-/* SD Negeri 1 Godegan - Global UI Design System (sd-ui.css v134) */
+/* SD Negeri 1 Godegan - Global UI Design System (sd-ui.css v136) */
 :root {
   --sd-g: #14532d;
   --sd-g2: #166534;
@@ -47,20 +47,21 @@
   position: relative;
   border-radius: var(--sd-r);
   overflow: hidden;
-  min-height: 118px;
+  min-height: 116px;
   margin: 12px 0 18px;
   padding: 20px 24px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: var(--sd-g) url('https://sd1godegan.github.io/web/slide-1.webp?v=134') center/cover no-repeat;
+  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=136') center/cover no-repeat;
+  border: 1px solid var(--sd-line);
   box-shadow: var(--sd-sh);
 }
 .sd-hero::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(95deg, rgba(11, 53, 30, 0.90) 0%, rgba(16, 72, 40, 0.72) 55%, rgba(11, 53, 30, 0.45) 100%);
+  background: linear-gradient(95deg, rgba(255, 255, 255, 0.96) 0%, rgba(247, 250, 248, 0.89) 58%, rgba(247, 250, 248, 0.62) 100%);
 }
 .sd-hero > * {
   position: relative;
@@ -72,7 +73,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #fde047;
+  color: var(--sd-g2);
   margin: 0 0 4px;
 }
 .sd-hero h1 {
@@ -80,14 +81,14 @@
   font-size: 24px;
   line-height: 1.25;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--sd-ink);
   letter-spacing: -0.01em;
 }
 .sd-hero p {
   margin: 5px 0 0;
   font-size: 13.5px;
   line-height: 1.45;
-  color: rgba(255, 255, 255, 0.9);
+  color: #465a4e;
   max-width: 640px;
 }
 

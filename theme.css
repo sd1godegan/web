@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v134 (Fase 3 — Design Tokens & !important Cleanup)
+   Version : v136 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=134
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=136
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-25
    --------------------------------------------------------------------------
@@ -3106,24 +3106,95 @@ html[data-page="spmb"] :is(.post,.post-outer,.post-outer-container,.post-body,.i
   }
 }
 
-/* === v134 Drawer 1-Kolom & Agenda Rentang Merah === */
-html body #gdHeader.gd-nav-open .godegan-primary-nav,
-html body #gdHeader.gd-nav-open #gdPrimaryNav {
+/* === v136 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
+html body #gdHeader:not(#x):not(#y):not(#z) .nav-sis-mobile,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile,
+html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile {
+  display: none !important;
+}
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav,
+html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open #gdPrimaryNav,
+html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open #gdPrimaryNav {
   display: flex !important;
   flex-direction: column !important;
   align-items: stretch !important;
-  gap: 8px !important;
+  justify-content: flex-start !important;
+  grid-template-columns: none !important;
+  gap: 6px !important;
+  width: 100% !important;
+  height: auto !important;
+  background: #ffffff !important;
 }
-html body #gdHeader.gd-nav-open .godegan-primary-nav a.nav-cta-spmb,
-html body #gdHeader.gd-nav-open #gdPrimaryNav > a.nav-cta-spmb {
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-links,
+html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-links {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  width: 100% !important;
+  flex: 0 0 auto !important;
+}
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-item,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open a.gd-nav-item,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-trigger {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 44px !important;
+  background: #f8fbf9 !important;
+  color: #18261e !important;
+  border: 1px solid #e2ebe5 !important;
+  border-radius: 10px !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+}
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-item.nav-current,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open a.gd-nav-item.nav-current {
+  background: #eef7f1 !important;
+  border-color: #b7dec4 !important;
+  color: #14532d !important;
+}
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-item::after,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-item::before,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-item.nav-current::after,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .gd-nav-item.nav-current::before,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open a::after,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open a::before {
+  display: none !important;
+  content: none !important;
+}
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-cta-spmb,
+html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-cta-spmb,
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open #gdPrimaryNav > a.nav-cta-spmb {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   width: 100% !important;
   height: 46px !important;
   min-height: 46px !important;
   max-height: 46px !important;
-  padding: 0 18px !important;
-  justify-content: center !important;
-  align-items: center !important;
   flex: 0 0 auto !important;
+  margin: 4px 0 0 !important;
+  padding: 0 18px !important;
+  border-radius: 10px !important;
+  background: #eef7f1 !important;
+  border: 1px solid #9ecdb1 !important;
+  color: #14532d !important;
+  font-weight: 700 !important;
 }
-.agenda-date strong.is-range { font-size: 13px !important; letter-spacing: -0.02em; white-space: nowrap; }
-.agenda-date { min-width: 56px; }
+html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-cta-spmb:hover,
+html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-cta-spmb:hover {
+  background: #dff0e5 !important;
+  color: #14532d !important;
+}
+@media (max-width: 1279px) and (orientation: landscape) {
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav,
+  html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open #gdPrimaryNav,
+  html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open #gdPrimaryNav {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    align-items: stretch !important;
+  }
+}
