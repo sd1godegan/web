@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v136 (Fase 3 — Design Tokens & !important Cleanup)
+   Version : v137 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=136
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=137
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-25
    --------------------------------------------------------------------------
@@ -3106,7 +3106,7 @@ html[data-page="spmb"] :is(.post,.post-outer,.post-outer-container,.post-body,.i
   }
 }
 
-/* === v136 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
+/* === v137 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
 html body #gdHeader:not(#x):not(#y):not(#z) .nav-sis-mobile,
 html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile,
 html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile {
