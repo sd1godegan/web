@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v161 (Blogger Hero Conflict Cleanup)
+   Version : v162 (Navigation Typography Parity)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=161
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=162
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-27
    --------------------------------------------------------------------------
@@ -3132,3 +3132,20 @@ html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-
 html body #godegan-live-content #section-agenda #live-agenda{flex:0 0 auto!important;justify-content:flex-start!important;gap:12px!important}
 html body #godegan-live-content #section-agenda .agenda-card{flex:0 0 auto!important;align-items:center!important;height:auto!important}
 html body #godegan-live-content #section-agenda .agenda-date{flex:0 0 60px!important;min-width:60px!important;align-self:center!important;padding:6px 4px!important}
+
+
+/* v162 — Samakan tipografi Beranda (a.gd-nav-item) dengan menu dropdown
+   (button.gd-nav-trigger). Berlaku untuk desktop; tidak mengubah ukuran
+   dan susunan navigasi mobile yang diatur pada media query. */
+html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav .gd-nav-item,
+html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav .gd-nav-trigger {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 1 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
