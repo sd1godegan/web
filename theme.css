@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v132 (Fase 3 — Design Tokens & !important Cleanup)
+   Version : v133 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=132
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=133
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-25
    --------------------------------------------------------------------------
@@ -3105,3 +3105,25 @@ html[data-page="spmb"] :is(.post,.post-outer,.post-outer-container,.post-body,.i
     background: #eef7f1 !important;
   }
 }
+
+/* === v133 Drawer 1-Kolom & Agenda Rentang Merah === */
+html body #gdHeader.gd-nav-open .godegan-primary-nav,
+html body #gdHeader.gd-nav-open #gdPrimaryNav {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 8px !important;
+}
+html body #gdHeader.gd-nav-open .godegan-primary-nav a.nav-cta-spmb,
+html body #gdHeader.gd-nav-open #gdPrimaryNav > a.nav-cta-spmb {
+  width: 100% !important;
+  height: 46px !important;
+  min-height: 46px !important;
+  max-height: 46px !important;
+  padding: 0 18px !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex: 0 0 auto !important;
+}
+.agenda-date strong.is-range { font-size: 13px !important; letter-spacing: -0.02em; white-space: nowrap; }
+.agenda-date { min-width: 56px; }

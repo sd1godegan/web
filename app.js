@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version : v132 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version : v133 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=132
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=133
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-25
    --------------------------------------------------------------------------
@@ -406,9 +406,39 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     body.appendChild(node('span','live-card-more','Selengkapnya →'));
     a.appendChild(body);return a;
   }
+  function mergeHomeAgenda(list){
+    if(!list||list.length<2)return list||[];
+    var out=[];
+    list.forEach(function(x){
+      var s=new Date(x.tanggal_mulai),e=new Date(x.tanggal_selesai||x.tanggal_mulai);
+      s.setHours(0,0,0,0);e.setHours(0,0,0,0);
+      var key=text(x.judul||'').trim().toLowerCase()+'|'+text(x.kategori||x.jenis||'').trim().toLowerCase()+'|'+text(x.lokasi||'').trim().toLowerCase();
+      var prev=out.length?out[out.length-1]:null;
+      if(prev&&prev._hk===key&&!isNaN(s)&&prev._he){
+        var diff=Math.round((s-prev._he)/86400000);
+        if(diff>=-1&&diff<=1){
+          if(s<prev._hs)prev._hs=s;
+          if(e>prev._he)prev._he=e;
+          prev.tanggal_mulai=prev._hs.getFullYear()+'-'+String(prev._hs.getMonth()+1).padStart(2,'0')+'-'+String(prev._hs.getDate()).padStart(2,'0');
+          prev.tanggal_selesai=prev._he.getFullYear()+'-'+String(prev._he.getMonth()+1).padStart(2,'0')+'-'+String(prev._he.getDate()).padStart(2,'0');
+          return;
+        }
+      }
+      var c={};for(var k in x){if(Object.prototype.hasOwnProperty.call(x,k))c[k]=x[k];}
+      c._hk=key;c._hs=s;c._he=e;out.push(c);
+    });
+    return out;
+  }
   function agendaCard(item){
     var wrap=node('article','agenda-card'),d=dateParts(item.tanggal_mulai),date=node('div','agenda-date');
-    date.appendChild(node('strong','',d.day));date.appendChild(node('span','',d.month));wrap.appendChild(date);
+    var _isHol=/libur|peringatan|cuti|natal|tahun baru|hari besar|nasional/i.test(text(item.kategori||item.jenis||'')+' '+text(item.judul||''));
+    var _sD=new Date(item.tanggal_mulai),_eD=new Date(item.tanggal_selesai||item.tanggal_mulai);
+    var _rng=!isNaN(_sD)&&!isNaN(_eD)&&_eD>_sD&&_sD.getMonth()===_eD.getMonth()&&_sD.getFullYear()===_eD.getFullYear();
+    var _dayTxt=_rng?(_sD.getDate()+'\u2013'+_eD.getDate()):d.day;
+    var _ds=node('strong',_rng?'is-range':'',_dayTxt);
+    date.appendChild(_ds);date.appendChild(node('span','',d.month));
+    if(_isHol){wrap.classList.add('is-hol');date.style.background='#fef2f2';date.style.color='#b91c1c';wrap.style.borderLeft='3px solid #dc2626';}
+    wrap.appendChild(date);
     var copy=node('div','agenda-copy');var st=new Date(item.tanggal_mulai),td=new Date();st.setHours(0,0,0,0);td.setHours(0,0,0,0);
     var h=Math.round((st-td)/86400000),rel=h<0?'Sedang berlangsung':h===0?'Hari ini':h===1?'Besok':h+' hari lagi';
     copy.appendChild(node('div','live-card-meta',d.label+' · '+rel));
@@ -439,7 +469,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     if(type==='agenda'){
       var now=new Date();now.setHours(0,0,0,0);
       items=(items||[]).filter(function(x){var e=new Date(x.tanggal_selesai||x.tanggal_mulai);e.setHours(0,0,0,0);return e>=now;})
-        .sort(function(p,q){return new Date(p.tanggal_mulai)-new Date(q.tanggal_mulai);}).slice(0,3);
+        .sort(function(p,q){return new Date(p.tanggal_mulai)-new Date(q.tanggal_mulai);});
+      items=mergeHomeAgenda(items).slice(0,3);
       if(!items.length){var sec=document.getElementById('section-agenda');sec.style.display='none';sec.parentNode.classList.add('gd-tanpa-agenda');return;}
     }
     if(type==='prestasi'){
@@ -592,7 +623,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=132';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=133';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');
