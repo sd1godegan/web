@@ -1,4 +1,4 @@
-/* SD Negeri 1 Godegan — Silent Website Preloader · v136 */
+/* SD Negeri 1 Godegan — Silent Website Preloader · v140 */
 (function () {
   'use strict';
   if (!document.documentElement.classList.contains('gd-welcome-active')) return;

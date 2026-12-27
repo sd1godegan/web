@@ -1,10 +1,10 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Application Script
-   Version : v136 (Fase 4 — Extracted inline JS from Blogger XML)
+   Version : v140 (Fase 4 — Extracted inline JS from Blogger XML)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/app.js?v=136
+   Live URL  : https://sd1godegan.github.io/web/app.js?v=140
    Site      : https://sd1godegan.sch.id
-   Updated   : 2026-12-25
+   Updated   : 2026-12-27
    --------------------------------------------------------------------------
    Loaded with defer right before </body> so HTML parses without blocking.
    Uses early parallel fetch window.__gdHomeEarlyFetch initiated in <head>.
@@ -431,7 +431,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   }
   function agendaCard(item){
     var wrap=node('article','agenda-card'),d=dateParts(item.tanggal_mulai),date=node('div','agenda-date');
-    var _isHol=/libur|peringatan|cuti|natal|tahun baru|hari besar|nasional/i.test(text(item.kategori||item.jenis||'')+' '+text(item.judul||''));
+    var _isHol=/libur|peringatan|cuti|natal|tahun\s*baru|isra|mi'?raj|nyepi|waisak|idul\s*fitri|idul\s*adha|lebaran|imlek|paskah|wafat|kenaikan|maulid|hijriah|buruh|pancasila|kemerdekaan|17\s*agustus|hari\s*besar|nasional/i.test(text(item.kategori||item.jenis||'')+' '+text(item.judul||''));
     var _sD=new Date(item.tanggal_mulai),_eD=new Date(item.tanggal_selesai||item.tanggal_mulai);
     var _rng=!isNaN(_sD)&&!isNaN(_eD)&&_eD>_sD&&_sD.getMonth()===_eD.getMonth()&&_sD.getFullYear()===_eD.getFullYear();
     var _dayTxt=_rng?(_sD.getDate()+'\u2013'+_eD.getDate()):d.day;
@@ -623,7 +623,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           a.className='godegan-slide'+(i===0?' is-active':'');
           a.setAttribute('aria-hidden',i===0?'false':'true');
           var u=String(x.gambar_url).replace(/sz=w[0-9]+/,'sz=w1080').replace(/[/]s[0-9]+[/]/,'/s1080/');
-          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=136';
+          var SLIDE1_CDN='https://sd1godegan.github.io/web/slide-1.webp?v=140';
           var srcUrl=(i===0)?SLIDE1_CDN:u;
           a.style.backgroundImage='none';
           var im=document.createElement('img');

@@ -1,26 +1,16 @@
-# sd1godegan-web v136
+# sd1godegan-web v140
 
-Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR), dibangun dari seluruh aset v136 dengan revisi tampilan tombol media sosial.
+Paket aset publik Website SD Negeri 1 Godegan (GODEGAN BERSINAR), diperbarui **2026-12-27**.
 
 ## Isi Paket
-- `base-legacy.css` — dipertahankan dari v120.
-- `theme.css` — gaya tema utama, termasuk perbaikan tombol media sosial v121.
-- `app.js` — dipertahankan identik dari v120.
-- `welcome.css` — dipertahankan identik dari v120.
-- `welcome.js` — dipertahankan identik dari v120.
-- `welcome-preload.js` — dipertahankan identik dari v120.
-- `home.json`, `slide-1.webp`, `logo-sd1godegan.webp` — dipertahankan dari v120.
+- `sd-ui.css` (`v140`) — Stylesheet global terpusat (hero foto cerah `116px/102px`, lebar `1240px`, komponen Guru/Fasilitas/Agenda+Kalender/Informasi, modal galeri).
+- `theme.css` (`v140`) — Gaya tema utama, termasuk drawer 1-kolom cerah tanpa `Login SIS` (dipindahkan ke modal awal Layer 1).
+- `welcome.css` (`v140`) — Tampilan Layer 1 (modal gerbang sekolah) bernuansa putih–mint cerah.
+- `welcome.js` & `welcome-preload.js` (`v140`) — Logika gerbang awal & preload data.
+- `app.js` (`v140`) — Logika beranda (termasuk Agenda ringkas dengan deteksi hari libur nasional yang diperluas).
+- `base-legacy.css` (`v140`) — Gaya dasar Contempo Blogger terkompilasi.
+- `logo-sd1godegan.webp`, `slide-1.webp` — Aset gambar WebP.
 
-## Perbaikan v121
-- Desktop: tombol utama lebar 158 px dan label satu baris.
-- HP: tombol utama bulat 50 × 50 px.
-- Posisi tombol disesuaikan dengan jarak tepi dan safe area perangkat.
-- Fungsi JavaScript menu media sosial tetap menggunakan `app.js` v120 tanpa perubahan.
-
-
-Versi v122: navigasi tablet landscape menggunakan hamburger dengan menu grid tiga kolom; tablet portrait dua kolom. Menu tampil penuh tanpa scroll horizontal maupun scroll internal. Desktop mulai 1280px. Fitur JavaScript dan aset v121 dipertahankan.
-
-
-## v130
-- Header 3-zona (Logo+Judul kiri, 5 menu tengah dengan dropdown submenu, tombol kanan SPMB).
-- File `home.json` sengaja tidak disertakan agar data live di GitHub Pages tidak tertimpa.
+## Sinkronisasi Pasangan
+- Tema Blogger: `Theme_Blogger_SD_Negeri_1_Godegan_v148.xml`
+- Halaman Blogger: `Halaman_Blogger_SD_Negeri_1_Godegan_v46.zip`

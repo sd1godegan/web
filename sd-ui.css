@@ -1,4 +1,11 @@
-/* SD Negeri 1 Godegan - Global UI Design System (sd-ui.css v136) */
+/* ==========================================================================
+   SD Negeri 1 Godegan — Global UI Design System
+   Version : v140 (Redesign Tahap 1 — Compact Bright Hero, 1240px Layout)
+   Repo    : https://github.com/sd1godegan/web
+   Live URL: https://sd1godegan.github.io/web/sd-ui.css?v=140
+   Site    : https://sd1godegan.sch.id
+   Updated : 2026-12-27
+   ========================================================================== */
 :root {
   --sd-g: #14532d;
   --sd-g2: #166534;
@@ -15,7 +22,7 @@
   --sd-line: #e2ebe5;
   --sd-bg: #f7faf8;
   --sd-card: #ffffff;
-  --sd-max: 1040px;
+  --sd-max: 1240px;
   --sd-r: 14px;
   --sd-r-sm: 10px;
   --sd-sh: 0 2px 10px rgba(15, 51, 32, 0.05);
@@ -53,7 +60,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=136') center/cover no-repeat;
+  background: #f4faf6 url('https://sd1godegan.github.io/web/slide-1.webp?v=140') center/cover no-repeat;
   border: 1px solid var(--sd-line);
   box-shadow: var(--sd-sh);
 }
@@ -697,5 +704,207 @@
   }
   .sd-info-row .sd-btn {
     width: 100%;
+  }
+}
+
+
+/* =========================================================
+   3b. AGENDA 2-KOLOM + KALENDER BULANAN (v140)
+   ========================================================= */
+#gd-page.sd-ui .sd-ag-layout {
+  display: grid;
+  grid-template-columns: 332px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+#gd-page.sd-ui .sd-cal {
+  background: #ffffff;
+  border: 1px solid var(--sd-line);
+  border-radius: 14px;
+  padding: 14px;
+}
+#gd-page.sd-ui .sd-cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+#gd-page.sd-ui .sd-cal-month {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--sd-ink);
+  text-align: center;
+}
+#gd-page.sd-ui .sd-cal-nav {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  border: 1px solid var(--sd-line);
+  background: #f8fbf9;
+  color: var(--sd-ink);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+#gd-page.sd-ui .sd-cal-nav:hover {
+  background: var(--sd-g-soft);
+  border-color: #b7d3c2;
+}
+#gd-page.sd-ui .sd-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+#gd-page.sd-ui .sd-cal-dow {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sd-mut);
+  padding: 4px 0;
+  text-transform: uppercase;
+}
+#gd-page.sd-ui .sd-cal-dow.is-sun {
+  color: var(--sd-red-d);
+}
+#gd-page.sd-ui .sd-cal-day {
+  position: relative;
+  height: 38px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--sd-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+#gd-page.sd-ui .sd-cal-day:hover {
+  background: var(--sd-g-soft);
+}
+#gd-page.sd-ui .sd-cal-day.is-out {
+  opacity: 0.32;
+  cursor: default;
+}
+#gd-page.sd-ui .sd-cal-day.is-out:hover {
+  background: transparent;
+}
+#gd-page.sd-ui .sd-cal-day.is-sun {
+  color: var(--sd-red-d);
+}
+#gd-page.sd-ui .sd-cal-day.is-hol {
+  background: var(--sd-red-bg);
+  color: var(--sd-red-d);
+}
+#gd-page.sd-ui .sd-cal-day.is-today {
+  border-color: var(--sd-g2);
+  font-weight: 800;
+}
+#gd-page.sd-ui .sd-cal-day.is-sel {
+  background: var(--sd-g);
+  border-color: var(--sd-g);
+  color: #ffffff;
+}
+#gd-page.sd-ui .sd-cal-day.is-sel .sd-cal-dot {
+  background: #fde047;
+}
+#gd-page.sd-ui .sd-cal-dots {
+  display: flex;
+  gap: 2px;
+  height: 5px;
+  align-items: center;
+}
+#gd-page.sd-ui .sd-cal-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--sd-g2);
+}
+#gd-page.sd-ui .sd-cal-dot.is-hol {
+  background: var(--sd-red);
+}
+#gd-page.sd-ui .sd-cal-dot.is-warn {
+  background: var(--sd-gold);
+}
+#gd-page.sd-ui .sd-cal-foot {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--sd-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--sd-mut);
+}
+#gd-page.sd-ui .sd-cal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+#gd-page.sd-ui .sd-cal-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+#gd-page.sd-ui .sd-cal-link {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--sd-g2);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 2px 4px;
+  white-space: nowrap;
+}
+#gd-page.sd-ui .sd-cal-link:hover {
+  color: var(--sd-g);
+}
+#gd-page.sd-ui .sd-ag-side {
+  min-width: 0;
+}
+#gd-page.sd-ui .sd-ag-subbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: var(--sd-mut);
+  font-weight: 600;
+}
+#gd-page.sd-ui .sd-ag-row {
+  align-items: center;
+  padding: 10px 14px;
+  gap: 12px;
+}
+#gd-page.sd-ui .sd-ag-row .sd-ag-title {
+  color: var(--sd-ink);
+  font-size: 14.5px;
+  margin: 0;
+}
+#gd-page.sd-ui .sd-ag-row.is-hol .sd-ag-title {
+  color: var(--sd-red-d);
+}
+#gd-page.sd-ui .sd-date {
+  padding: 6px 5px;
+}
+@media (max-width: 860px) {
+  #gd-page.sd-ui .sd-ag-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 }
