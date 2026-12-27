@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v150 (Fase 3 — Design Tokens & !important Cleanup)
+   Version : v160 (Fase 3 — Design Tokens & !important Cleanup)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=150
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=160
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-27
    --------------------------------------------------------------------------
@@ -1218,7 +1218,7 @@ html body .gd-footer .gd-footer-bottom{margin-top:34px!important;padding-top:16p
 /* ==========================================================================
    7. Hide Legacy Version Labels
    ========================================================================== */
-/* v64: sembunyikan label versi halaman */
+/* v66: sembunyikan label versi halaman */
 html body .gd-ver,html body .theme-build-version{display:none!important}
 
 /* ==========================================================================
@@ -3106,7 +3106,7 @@ html[data-page="spmb"] :is(.post,.post-outer,.post-outer-container,.post-body,.i
   }
 }
 
-/* === v150 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
+/* === v160 Clean 1-Column Light Drawer (No Multi-Column Grid, No Login SIS) === */
 html body #gdHeader:not(#x):not(#y):not(#z) .nav-sis-mobile,
 html body #gdHeader:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile,
 html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-nav a.nav-sis-mobile {
@@ -3199,7 +3199,7 @@ html body #gdHeader.sticky:not(#x):not(#y):not(#z).gd-nav-open .godegan-primary-
   }
 }
 
-/* v150 Fix: Prevent single homepage Agenda card from stretching vertically */
+/* v160 Fix: Prevent single homepage Agenda card from stretching vertically */
 html body #godegan-live-content #section-agenda #live-agenda{flex:0 0 auto!important;justify-content:flex-start!important;gap:12px!important}
 html body #godegan-live-content #section-agenda .agenda-card{flex:0 0 auto!important;align-items:center!important;height:auto!important}
 html body #godegan-live-content #section-agenda .agenda-date{flex:0 0 60px!important;min-width:60px!important;align-self:center!important;padding:6px 4px!important}

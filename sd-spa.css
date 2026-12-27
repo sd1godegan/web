@@ -1,5 +1,5 @@
 /* =====================================================================
- * SD Negeri 1 Godegan | Unified Minimal SPA Stylesheet (sd-spa.css v150)
+ * SD Negeri 1 Godegan | Unified Minimal SPA Stylesheet (sd-spa.css v160)
  * Built from scratch for: Pelayanan Publik, SPMB, SKM
  * Design system: Bright white-mint, 1240px, Agenda & Guru & Staf parity
  * Updated: 2026-12-27
@@ -135,7 +135,7 @@
   box-shadow:0 2px 10px rgba(16,61,39,.035);
   background-image:
     linear-gradient(95deg,rgba(255,255,255,.96) 0%,rgba(244,250,246,.85) 50%,rgba(241,247,243,.30) 100%),
-    url('https://sd1godegan.github.io/web/slide-1.webp?v=150');
+    url('https://sd1godegan.github.io/web/slide-1.webp?v=160');
   background-size:cover;
   background-position:center 42%;
   display:flex;
@@ -565,7 +565,7 @@
 }
 
 
-/* v150 SVG Icon & Comprehensive Clean Card Enhancements */
+/* v160 SVG Icon & Comprehensive Clean Card Enhancements */
 .spa-svg{display:block;flex:0 0 auto}
 .spa-ico{
   width:42px;height:42px;border-radius:12px;
@@ -618,3 +618,559 @@
 .spa-pill .spa-svg{width:14px;height:14px}
 .spa-scale-emoji{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:999px;background:#eef4f0;color:var(--spa-em);font-weight:800;font-size:13px;margin:0 auto 6px}
 .spa-scale-btn.is-active .spa-scale-emoji{background:var(--spa-em);color:#fff}
+
+/* v160: Proportional full-width layouts, 2-col splits, SOP SP/SOP images, SKM bars */
+.spa-form-card{max-width:100%!important;width:100%!important;margin:0}
+.spa-split-2{display:grid;grid-template-columns:1.28fr .92fr;gap:16px;align-items:start}
+.spa-split-even{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.spa-row-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.spa-bar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px}
+.spa-bar-grid .spa-bar-row{border-bottom:1px solid #f0f5f2}
+.spa-contact-list{display:flex;flex-direction:column;gap:10px;margin:14px 0 16px}
+.spa-contact-item{display:flex;align-items:flex-start;gap:11px;padding:10px 12px;border:1px solid var(--spa-line);border-radius:12px;background:#fbfdfb}
+.spa-contact-item strong{display:block;font-size:12.5px;color:var(--spa-ink);margin-bottom:2px}
+.spa-contact-item span,.spa-contact-item a{display:block;font-size:13px;color:var(--spa-mut);line-height:1.45}
+.spa-contact-item a:hover{color:var(--spa-em)}
+.spa-contact-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+.spa-sop-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.spa-sop-tag{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--spa-mint);border:1px solid var(--spa-mint-line);color:var(--spa-em);font-size:12px;font-weight:700}
+.spa-sop-imgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.spa-sop-imgs.is-one{grid-template-columns:1fr;max-width:680px}
+.spa-sop-fig{margin:0;border:1px solid var(--spa-line);border-radius:12px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.spa-sop-fig-cap{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;background:#f7faf8;border-bottom:1px solid var(--spa-line);font-size:12.5px;font-weight:700;color:var(--spa-ink)}
+.spa-sop-fig img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:#fff;cursor:zoom-in}
+.spa-sop-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.spa-dl-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--spa-mint-line);background:var(--spa-mint);color:var(--spa-em);font-size:12.5px;font-weight:700;cursor:pointer;transition:.15s}
+.spa-dl-btn:hover{background:#dff0e5;border-color:#b5d7c1}
+.spa-zone-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin:0;padding:0;list-style:none}
+.spa-zone-grid li{padding:7px 10px;border:1px solid #eef3ef;border-radius:10px;background:#fbfdfb;font-size:13px;color:var(--spa-ink)}
+.spa-zone-grid li span{display:block;font-size:11.8px;color:var(--spa-mut);margin-top:1px}
+.spa-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.spa-info-kv{padding:11px 13px;border:1px solid var(--spa-line);border-radius:12px;background:#fbfdfb}
+.spa-info-kv strong{display:block;font-size:11.8px;text-transform:uppercase;letter-spacing:.03em;color:var(--spa-mut);margin-bottom:3px}
+.spa-info-kv span{display:block;font-size:13.5px;color:var(--spa-ink);line-height:1.5;white-space:pre-line}
+@media(max-width:920px){
+  .spa-split-2,.spa-split-even,.spa-row-3,.spa-bar-grid,.spa-sop-imgs,.spa-zone-grid,.spa-info-grid{grid-template-columns:1fr}
+}
+
+/* v160: Complete 1-to-1 class parity fix for Pelayanan, SKM, and SPMB */
+.spa-view{display:block}
+.spa-view[hidden]{display:none!important}
+
+/* Brand text wrapper (HTML uses .spa-brand > span > strong/small) */
+.spa-brand > span{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.spa-brand > span strong{font-size:15px;font-weight:800;color:var(--spa-ink);white-space:nowrap}
+.spa-brand > span small{font-size:11.5px;font-weight:600;color:var(--spa-mut);white-space:nowrap}
+
+/* SVG sizing */
+.spa-svg{width:20px;height:20px;display:block;flex:0 0 auto}
+.spa-svg-sm{width:16px;height:16px;display:block;flex:0 0 auto}
+.spa-ico .spa-svg{width:20px;height:20px}
+.spa-ico-sm .spa-svg{width:17px;height:17px}
+.spa-home .spa-svg-sm,.spa-btn .spa-svg-sm,.spa-btn-sec .spa-svg-sm,.spa-pill .spa-svg-sm{width:15px;height:15px}
+
+/* Nav button alias (.spa-nav-btn == .spa-tab) */
+.spa-nav-btn{
+  appearance:none;
+  border:1px solid transparent;
+  background:transparent;
+  color:#3c5346;
+  font:inherit;
+  font-size:13px;
+  font-weight:600;
+  padding:7px 14px;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.spa-nav-btn:hover{background:#f3f8f5;color:var(--spa-em)}
+.spa-nav-btn.is-active{
+  background:var(--spa-mint);
+  color:var(--spa-em);
+  border-color:var(--spa-mint-line);
+  font-weight:700;
+}
+
+/* Hero kicker & interactive pill button */
+.spa-kicker{
+  display:block;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--spa-em);
+  margin:0 0 3px;
+}
+.spa-hero-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button.spa-pill{
+  appearance:none;
+  cursor:pointer;
+  font:inherit;
+  background:rgba(255,255,255,.94);
+  padding:8px 14px;
+  transition:background .15s ease,border-color .15s ease;
+}
+button.spa-pill:hover{background:var(--spa-mint);border-color:var(--spa-em)}
+
+/* Grids */
+.spa-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.spa-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.spa-grid + .spa-grid{margin-top:16px}
+.spa-view > .spa-card + .spa-card{margin-top:16px}
+
+/* Tile cards (quick jump cards) */
+.spa-tile{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:8px;
+  text-align:left;
+  width:100%;
+  appearance:none;
+  cursor:pointer;
+  font:inherit;
+  color:var(--spa-ink);
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;
+}
+.spa-tile:hover{
+  transform:translateY(-2px);
+  border-color:var(--spa-mint-line);
+  box-shadow:0 8px 20px rgba(16,61,39,.07);
+}
+.spa-tile-top{display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:2px}
+.spa-tile-arrow{width:18px;height:18px;color:#6b8274;transition:transform .16s ease,color .16s ease}
+.spa-tile:hover .spa-tile-arrow{color:var(--spa-em);transform:translateX(3px)}
+.spa-tile h3{margin:0;font-size:15.5px;font-weight:800;color:var(--spa-ink)}
+.spa-tile p{margin:0;font-size:13px;color:var(--spa-mut);line-height:1.45}
+
+/* Stat cards on SPMB summary */
+.spa-stat-card{display:flex;align-items:center;gap:12px;padding:15px 18px}
+.spa-stat-card small{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--spa-mut);margin-bottom:2px}
+.spa-stat-card strong{display:block;font-size:16.5px;font-weight:800;color:var(--spa-ink);line-height:1.25}
+
+/* Clickable service rows (15 official Pelayanan services) */
+.spa-svc-row{
+  width:100%;
+  appearance:none;
+  background:#fbfdfc;
+  border:1px solid #edf3ef;
+  border-radius:12px;
+  padding:10px 12px;
+  cursor:pointer;
+  font:inherit;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  text-align:left;
+  color:var(--spa-ink);
+  transition:background .15s ease,border-color .15s ease,transform .12s ease;
+}
+.spa-svc-row:hover{background:var(--spa-mint);border-color:var(--spa-mint-line);transform:translateX(2px)}
+.spa-svc-txt{min-width:0;flex:1}
+.spa-svc-txt strong{display:block;font-size:13.4px;font-weight:700;color:var(--spa-ink);line-height:1.3}
+.spa-svc-txt span{display:block;font-size:11.9px;color:var(--spa-mut);margin-top:2px;line-height:1.35}
+.spa-svc-row .spa-svg-sm{color:#6f8679;flex:0 0 auto}
+.spa-svc-row:hover .spa-svg-sm{color:var(--spa-em)}
+
+/* Forms, rows & buttons */
+.spa-form{display:flex;flex-direction:column;gap:12px}
+.spa-row-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.spa-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:4px}
+.spa-btn{
+  background:var(--spa-em);
+  color:#fff;
+  border-color:var(--spa-em);
+  text-decoration:none!important;
+}
+.spa-btn:hover:not(:disabled){background:var(--spa-em-d);border-color:var(--spa-em-d);color:#fff}
+.spa-btn-sec{
+  appearance:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:9px 16px;
+  border-radius:999px;
+  border:1px solid #d4e2d9;
+  background:#fff;
+  color:#2f473a;
+  font:inherit;
+  font-size:13.2px;
+  font-weight:700;
+  cursor:pointer;
+  white-space:nowrap;
+  text-decoration:none!important;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+.spa-btn-sec:hover:not(:disabled){background:var(--spa-mint);color:var(--spa-em);border-color:var(--spa-mint-line)}
+
+/* SKM progress & KPI grid */
+.spa-progress{height:7px;border-radius:999px;background:#e8f0eb;overflow:hidden;margin:0 0 18px}
+.spa-progress > i{display:block;height:100%;background:var(--spa-em);border-radius:999px;transition:width .25s ease}
+.spa-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.spa-kpi{
+  background:#f7faf8;
+  border:1px solid var(--spa-line);
+  border-radius:14px;
+  padding:14px 16px;
+}
+.spa-kpi span{display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--spa-mut);margin-bottom:4px}
+.spa-kpi strong{display:block;font-size:24px;font-weight:800;color:var(--spa-ink);line-height:1.15}
+
+/* Modal card aliases (Maklumat Pelayanan & SOP image zoom) */
+.spa-modal-card{
+  width:min(760px,100%);
+  max-height:90vh;
+  background:#fff;
+  border:1px solid var(--spa-line);
+  border-radius:20px;
+  box-shadow:0 24px 64px rgba(16,61,39,.18);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+.spa-x{
+  width:34px;
+  height:34px;
+  border-radius:999px;
+  border:1px solid var(--spa-line);
+  background:var(--spa-bg);
+  color:#385042;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  padding:0;
+}
+.spa-x:hover{background:var(--spa-mint);color:var(--spa-em);border-color:var(--spa-mint-line)}
+.spa-doc-frame{
+  background:var(--spa-bg);
+  border:1px solid var(--spa-line);
+  border-radius:14px;
+  overflow:hidden;
+}
+
+/* Responsive parity */
+@media(max-width:980px){
+  .spa-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+  .spa-grid-2,.spa-grid-3,.spa-row-2,.spa-kpis{grid-template-columns:1fr}
+  .spa-head-in{flex-wrap:wrap;gap:8px;padding:8px 0}
+  .spa-nav{order:3;width:100%}
+  .spa-brand > span strong{font-size:14px}
+  .spa-home{font-size:12px;padding:6px 10px}
+}
+
+/* v160: Info-first SPMB Ringkasan summary cards */
+.spa-info-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.spa-sum-card{background:#fff;border:1px solid var(--spa-line);border-radius:16px;padding:16px 18px;box-shadow:0 1px 6px rgba(16,61,39,.025)}
+.spa-sum-card h3{margin:0 0 8px;font-size:14.5px;font-weight:800;color:var(--spa-ink);display:flex;align-items:center;gap:9px}
+.spa-sum-list{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.spa-sum-list li{font-size:13px;color:#334a3d;line-height:1.45;padding-bottom:7px;border-bottom:1px solid #f1f5f2}
+.spa-sum-list li:last-child{padding-bottom:0;border-bottom:0}
+.spa-sum-list li strong{display:block;font-size:11.2px;text-transform:uppercase;letter-spacing:.04em;color:var(--spa-mut);margin-bottom:2px}
+.spa-acc-kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:920px){
+  .spa-info-summary,.spa-acc-kv{grid-template-columns:1fr}
+}
+
+/* v160: Polished equal-height SPMB summary cards & clean readable accordions */
+.spa-info-summary{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:16px;
+  align-items:stretch;
+}
+.spa-sum-card{
+  background:#fff;
+  border:1px solid var(--spa-line);
+  border-radius:18px;
+  padding:18px 20px;
+  box-shadow:0 2px 10px rgba(16,61,39,.03);
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+.spa-sum-card h3{
+  margin:0 0 12px;
+  padding-bottom:10px;
+  border-bottom:1px solid #eef3ef;
+  font-size:15px;
+  font-weight:800;
+  color:var(--spa-ink);
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+/* Stat row for Daya Tampung & Kuota (label left, bold pill right) */
+.spa-stat-rows{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;flex:1}
+.spa-stat-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:9px 12px;
+  border-radius:12px;
+  background:#f8fbf9;
+  border:1px solid #e7f0ea;
+}
+.spa-stat-row .lbl{font-size:13px;font-weight:600;color:#2b4135}
+.spa-stat-row .val{
+  font-size:14px;
+  font-weight:800;
+  color:var(--spa-em);
+  background:#fff;
+  border:1px solid var(--spa-mint-line);
+  border-radius:999px;
+  padding:3px 12px;
+  white-space:nowrap;
+}
+
+/* Timeline row for Jadwal Utama */
+.spa-tl-rows{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;flex:1}
+.spa-tl-row{
+  padding:9px 12px;
+  border-left:3px solid var(--spa-em);
+  border-radius:0 10px 10px 0;
+  background:#f8fbf9;
+}
+.spa-tl-row strong{
+  display:block;
+  font-size:11.2px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:var(--spa-mut);
+  margin-bottom:2px;
+}
+.spa-tl-row span{
+  display:block;
+  font-size:13.2px;
+  font-weight:700;
+  color:var(--spa-ink);
+  line-height:1.4;
+}
+
+/* Clean info cards inside Ketentuan & Accordions */
+.spa-kv-stack{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;flex:1}
+.spa-kv-card{
+  padding:10px 13px;
+  border-radius:12px;
+  background:#f8fbf9;
+  border:1px solid #e7f0ea;
+}
+.spa-kv-card strong{
+  display:block;
+  font-size:11.2px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:var(--spa-mut);
+  margin-bottom:3px;
+}
+.spa-kv-card span{
+  display:block;
+  font-size:13.3px;
+  color:var(--spa-ink);
+  line-height:1.5;
+  white-space:pre-line;
+}
+.spa-kv-card.is-accent{
+  background:var(--spa-mint);
+  border-color:var(--spa-mint-line);
+}
+.spa-kv-card.is-accent strong{color:var(--spa-em)}
+.spa-kv-card.is-accent span{font-weight:800;color:var(--spa-em-d);font-size:14.2px}
+
+/* Accordion inner polished grids */
+.spa-acc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.spa-acc-tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.spa-acc-kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+
+@media(max-width:960px){
+  .spa-info-summary,.spa-acc-stats,.spa-acc-tl,.spa-acc-kv{grid-template-columns:1fr}
+}
+
+/* v160: Dynamic SKM multi-question per unsur layout (skm_unsur + skm_soal + skm_opsi) */
+.spa-q-list{display:flex;flex-direction:column;gap:14px;margin-top:14px}
+.spa-q-item{
+  padding:14px 16px;
+  border-radius:14px;
+  background:#f8fbf9;
+  border:1px solid #e5efe8;
+}
+.spa-q-text{
+  font-size:14.2px;
+  font-weight:700;
+  color:var(--spa-ink);
+  line-height:1.45;
+  margin:0 0 10px;
+}
+.spa-q-id{
+  display:inline-block;
+  font-size:11px;
+  font-weight:800;
+  color:var(--spa-em);
+  background:var(--spa-mint);
+  border:1px solid var(--spa-mint-line);
+  border-radius:999px;
+  padding:2px 8px;
+  margin-right:6px;
+  vertical-align:middle;
+}
+.spa-q-item .spa-scale{margin:0}
+.spa-q-item .spa-scale-btn{padding:10px 8px;border-radius:12px;background:#fff}
+.spa-q-item .spa-scale-btn.is-active{background:var(--spa-mint);border-color:var(--spa-em);color:var(--spa-em)}
+.spa-unsur-desc{margin:4px 0 0;font-size:13px;color:var(--spa-mut);line-height:1.45}
+
+/* v160: Defensive wrapping for SPMB quota pills and descriptive cards */
+.spa-stat-row{min-width:0}
+.spa-stat-row .lbl{min-width:0;overflow-wrap:anywhere}
+.spa-stat-row .val{
+  max-width:100%;
+  flex-shrink:0;
+  text-align:right;
+  overflow-wrap:anywhere;
+}
+.spa-kv-card{min-width:0}
+.spa-kv-card span{overflow-wrap:anywhere}
+.spa-acc-stats + .spa-acc-kv{margin-top:10px}
+
+/* v160: SPMB Track Explanation + Interactive Checklist + Print Styles */
+.spa-track-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin:0 0 12px;
+  padding:10px 12px;
+  border-radius:12px;
+  background:#f4f9f5;
+  border:1px solid #deebe2;
+}
+.spa-track-toolbar p{margin:0;font-size:12.8px;color:#3c5346;line-height:1.45}
+.spa-print-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:7px 14px;
+  border-radius:999px;
+  border:1px solid var(--spa-em);
+  background:#fff;
+  color:var(--spa-em);
+  font-size:12.8px;
+  font-weight:700;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.spa-print-btn:hover{background:var(--spa-mint)}
+.spa-track-list{display:flex;flex-direction:column;gap:12px}
+.spa-track-card{
+  border:1px solid #dfeae3;
+  border-radius:14px;
+  background:#fff;
+  padding:14px 16px;
+}
+.spa-track-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding-bottom:10px;
+  margin-bottom:12px;
+  border-bottom:1px solid #edf3ef;
+}
+.spa-track-head h4{margin:0;font-size:14.8px;font-weight:800;color:var(--spa-ink)}
+.spa-chk-count{
+  display:inline-flex;
+  align-items:center;
+  padding:3px 10px;
+  border-radius:999px;
+  background:var(--spa-mint);
+  color:var(--spa-em);
+  border:1px solid var(--spa-mint-line);
+  font-size:11.8px;
+  font-weight:800;
+}
+.spa-track-cols{
+  display:grid;
+  grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);
+  gap:14px;
+  align-items:start;
+}
+.spa-track-desc{
+  padding:11px 13px;
+  border-radius:12px;
+  background:#f8fbf9;
+  border:1px solid #e7f0ea;
+  font-size:13.2px;
+  line-height:1.58;
+  color:#2b4135;
+}
+.spa-track-desc strong,
+.spa-track-docs strong.spa-sub-lbl{
+  display:block;
+  font-size:11px;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:var(--spa-mut);
+  margin-bottom:6px;
+}
+.spa-chk-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+}
+.spa-chk-item label{
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid #e5efe8;
+  background:#fcfefd;
+  cursor:pointer;
+  font-size:13px;
+  line-height:1.45;
+  color:#1f3529;
+  transition:background .15s ease,border-color .15s ease;
+}
+.spa-chk-item label:hover{background:#f3f9f5;border-color:#c6dfd0}
+.spa-chk-item input[type="checkbox"]{
+  width:16px;
+  height:16px;
+  margin:2px 0 0;
+  flex-shrink:0;
+  accent-color:var(--spa-em);
+  cursor:pointer;
+}
+.spa-chk-item.is-done label{
+  background:#f0f8f3;
+  border-color:#bfe0cb;
+  color:#2d5a3f;
+}
+.spa-chk-item.is-done span{text-decoration:line-through;opacity:.82}
+@media(max-width:860px){
+  .spa-track-cols{grid-template-columns:1fr}
+}
+@media print{
+  .pv-bar,.spa-top,.spa-hero,.spa-kpis,.spa-track-toolbar,.spa-print-btn,.spa-nav{display:none!important}
+  body{background:#fff!important}
+  .spa-view{display:none!important}
+  #spmbInfoView,.spa-panel,.spa-acc{display:block!important;box-shadow:none!important;border:0!important;padding:0!important}
+  .spa-acc details{border:1px solid #ccc!important;margin-bottom:10px!important;break-inside:avoid}
+  .spa-acc details:not([data-print="track"]){display:none!important}
+  .spa-acc details[data-print="track"]{display:block!important}
+  .spa-acc details[data-print="track"] > .spa-acc-body{display:block!important}
+  .spa-track-cols{grid-template-columns:1fr 1.2fr!important}
+}
