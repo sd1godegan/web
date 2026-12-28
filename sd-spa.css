@@ -2,7 +2,7 @@
  * SD Negeri 1 Godegan | Unified Minimal SPA Stylesheet (sd-spa.css v160)
  * Built from scratch for: Pelayanan Publik, SPMB, SKM
  * Design system: Bright white-mint, 1240px, Agenda & Guru & Staf parity
- * Updated: 2026-12-27
+ * Updated: 2026-12-28
  * ===================================================================== */
 
 .spa-shell{
@@ -135,7 +135,7 @@
   box-shadow:0 2px 10px rgba(16,61,39,.035);
   background-image:
     linear-gradient(95deg,rgba(255,255,255,.96) 0%,rgba(244,250,246,.85) 50%,rgba(241,247,243,.30) 100%),
-    url('https://sd1godegan.github.io/web/slide-1.webp?v=160');
+    url('https://sd1godegan.github.io/web/slide-1.webp?v=166');
   background-size:cover;
   background-position:center 42%;
   display:flex;
