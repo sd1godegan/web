@@ -1,7 +1,7 @@
-/* Live URL: https://sd1godegan.github.io/web/lib.css?v=166 | Updated: 2026-12-28 */
+/* Live URL: https://sd1godegan.github.io/web/lib.css?v=170 | Updated: 2026-12-28 */
 /* ============================================================================
  * Perpustakaan Kuncup Mekar — SD Negeri 1 Godegan
- * lib.css | v166 (lib v1.3) | Full-bleed + Detail Buku + Statistik + SOP Foto & Lightbox
+ * lib.css | v170 (lib v1.3) | Full-bleed + Detail Buku + Statistik + SOP Foto & Lightbox
  * Scoped di dalam .lib-shell agar aman & tidak bentrok dengan tema Blogger.
  * ============================================================================ */
 
@@ -24,6 +24,8 @@
   min-height:100vh;
   line-height:1.55;
   box-sizing:border-box;
+  --lib-head-h:66px;
+  padding-top:var(--lib-head-h);
   border-radius:0;
   overflow-x:clip;
 }
@@ -32,7 +34,7 @@
 
 /* Full-bleed fluid header (transparent on top of hero -> frosted white on scroll) */
 .lib-head{
-  position:sticky;top:0;z-index:40;
+  position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:60!important;
   width:100%;
   background:rgba(255,255,255,.78);
   backdrop-filter:blur(14px);
@@ -331,6 +333,7 @@
   .lib-slide-cap{display:none}
 }
 @media (max-width:640px){
+  .lib-shell{--lib-head-h:104px}
   .lib-head-in{padding:10px 14px}
   .lib-nav{order:3;width:100%;justify-content:space-between;overflow-x:auto;border-top:1px solid rgba(20,83,45,.07);padding-top:4px}
   .lib-nav-btn{flex:1;text-align:center;padding:8px 8px;font-size:12.5px}

@@ -1,0 +1,55 @@
+
+/* === INOVASI KAMI (Slider + Modal ala Play Store) - v182 === */
+.gd-inov-sec{max-width:1200px;margin:28px auto 8px;padding:0 16px}
+.gd-inov-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.gd-inov-head h2{margin:4px 0 4px;font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:800;color:#0f172a;letter-spacing:-.02em}
+.gd-inov-head p{margin:0;color:#475569;font-size:.93rem}
+.gd-inov-nav{display:flex;gap:8px}
+.gd-inov-arrow{width:38px;height:38px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-size:18px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.18s}
+.gd-inov-arrow:hover{background:#14532d;color:#fff;border-color:#14532d}
+.gd-inov-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gd-inov-track::-webkit-scrollbar{height:6px}
+.gd-inov-track::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:99px}
+.gd-inov-card{flex:0 0 min(280px,80vw);scroll-snap-align:start;background:#fff;border:1px solid #e2e8f0;border-radius:18px;overflow:hidden;box-shadow:0 4px 14px rgba(15,23,42,.05);cursor:pointer;display:flex;flex-direction:column;text-align:left;padding:0;transition:transform .18s,box-shadow .18s,border-color .18s}
+.gd-inov-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(15,23,42,.1);border-color:#86efac}
+.gd-inov-thumb{position:relative;aspect-ratio:16/10;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;overflow:hidden}
+.gd-inov-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.gd-inov-thumb-badge{position:absolute;top:10px;left:10px;padding:3px 9px;border-radius:99px;background:rgba(15,23,42,.55);backdrop-filter:blur(4px);color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.gd-inov-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.gd-inov-title{font-size:1rem;font-weight:800;color:#0f172a;margin:0}
+.gd-inov-tag{font-size:.82rem;color:#475569;line-height:1.4;margin:0;flex:1}
+.gd-inov-cta{margin-top:8px;font-size:.78rem;font-weight:700;color:#14532d;display:inline-flex;align-items:center;gap:4px}
+.gd-inov-dots{display:flex;justify-content:center;gap:6px;margin-top:4px}
+.gd-inov-dot{width:7px;height:7px;border-radius:99px;border:none;background:#cbd5e1;padding:0;cursor:pointer;transition:.2s}
+.gd-inov-dot.is-active{width:22px;background:#14532d}
+
+/* Modal Play Store */
+.gd-im-backdrop{position:fixed;inset:0;z-index:9990;background:rgba(15,23,42,.62);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
+.gd-im-backdrop.is-open{display:flex}
+.gd-im-box{width:100%;max-width:680px;max-height:90vh;overflow-y:auto;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(15,23,42,.3);position:relative;color:#0f172a}
+.gd-im-top{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid #e2e8f0;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.gd-im-switch{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.gd-im-switch::-webkit-scrollbar{display:none}
+.gd-im-chip{flex:0 0 auto;border:1px solid #e2e8f0;background:#f8fafc;color:#334155;font-size:12px;font-weight:700;padding:6px 12px;border-radius:99px;cursor:pointer;transition:.15s}
+.gd-im-chip.is-active{background:#14532d;border-color:#14532d;color:#fff}
+.gd-im-close{flex:0 0 auto;width:34px;height:34px;border-radius:999px;border:none;background:#f1f5f9;color:#334155;font-size:20px;font-weight:700;cursor:pointer}
+.gd-im-body{padding:18px 20px 22px}
+.gd-im-hero{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.gd-im-icon{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0;box-shadow:0 8px 18px rgba(15,23,42,.15)}
+.gd-im-meta{flex:1;min-width:160px}
+.gd-im-meta h3{margin:0;font-size:1.28rem;font-weight:800;color:#0f172a}
+.gd-im-meta span{display:block;font-size:.82rem;color:#14532d;font-weight:700;margin-top:2px}
+.gd-im-open{display:inline-flex;align-items:center;justify-content:center;padding:10px 20px;border-radius:12px;background:#14532d;color:#fff!important;text-decoration:none!important;font-size:.88rem;font-weight:700;box-shadow:0 4px 12px rgba(20,83,45,.25);transition:.15s}
+.gd-im-open:hover{background:#166534}
+.gd-im-open.is-disabled{background:#e2e8f0;color:#64748b!important;box-shadow:none;pointer-events:none}
+.gd-im-gallery{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 0 10px;margin-bottom:14px}
+.gd-im-shot{flex:0 0 min(270px,78vw);aspect-ratio:16/10;border-radius:14px;overflow:hidden;border:1px solid #e2e8f0;scroll-snap-align:start;position:relative;cursor:zoom-in;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.gd-im-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.gd-im-shot small{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(15,23,42,.62);color:#fff;font-size:11px;padding:3px 8px;border-radius:8px;backdrop-filter:blur(3px)}
+.gd-im-desc{font-size:.92rem;line-height:1.58;color:#334155;margin:0 0 12px}
+.gd-im-feat-title{font-size:.82rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#14532d;margin:0 0 6px}
+.gd-im-feats{margin:0;padding-left:18px;font-size:.89rem;line-height:1.55;color:#334155}
+.gd-im-zoom{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.92);display:none;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.gd-im-zoom.is-open{display:flex}
+.gd-im-zoom img{max-width:96vw;max-height:88vh;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+@media(max-width:600px){.gd-inov-nav{display:none}.gd-im-box{border-radius:18px;max-height:92vh}.gd-im-body{padding:14px 14px 18px}}

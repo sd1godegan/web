@@ -1,8 +1,8 @@
 /* ==========================================================================
    SD Negeri 1 Godegan — Public Website Stylesheet
-   Version : v166 (Navigation Typography Parity)
+   Version : v170 (Navigation Typography Parity)
    Repo      : https://github.com/sd1godegan/web
-   Live URL  : https://sd1godegan.github.io/web/theme.css?v=166
+   Live URL  : https://sd1godegan.github.io/web/theme.css?v=170
    Site      : https://sd1godegan.sch.id
    Updated   : 2026-12-28
    --------------------------------------------------------------------------
@@ -201,7 +201,7 @@ body.collapsed-header .centered-top-container{
 }
 .centered-top-container .godegan-primary-nav a:not(.nav-sis):after{
   content:''!important;position:absolute!important;left:12px!important;right:12px!important;bottom:0!important;
-  height:3px!important;border:0!important;border-radius:3px!important;background:#16803c!important;
+  height:3px!important;border:0!important;border-radius:3px!important;background:#17003c!important;
   opacity:0!important;transform:scaleX(.12)!important;transform-origin:center!important;
   transition:transform .18s ease,opacity .18s ease!important;pointer-events:none!important
 }
@@ -490,7 +490,7 @@ body .page,body .page_body,body .page_body .centered{margin-top:0!important;padd
 /* v42: menu tanpa kotak */
 #gdHeader:not(#x):not(#y) .godegan-primary-nav a:not(.nav-sis),#gdHeader:not(#x):not(#y) .godegan-primary-nav a:not(.nav-sis):hover,#gdHeader:not(#x):not(#y) .godegan-primary-nav a:not(.nav-sis):focus,#gdHeader:not(#x):not(#y) .godegan-primary-nav a:not(.nav-sis):active{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;outline:0!important;-webkit-tap-highlight-color:transparent}
 #gdHeader:not(#x):not(#y) .godegan-primary-nav a:before{content:none!important}
-#gdHeader:not(#x):not(#y) .godegan-primary-nav a:focus-visible{outline:2px solid #16803c!important;outline-offset:-2px}
+#gdHeader:not(#x):not(#y) .godegan-primary-nav a:focus-visible{outline:2px solid #17003c!important;outline-offset:-2px}
 
 /* v43: slider lebar penuh + kartu pintasan */
 body:has(.godegan-slider){overflow-x:clip!important}
@@ -1323,7 +1323,7 @@ body:has(.gd-sam-ov) #gdHeader:not(#x):not(#y):not(#z){
 }
 
 
-/* v100 digantikan oleh v166 (kicker rata kiri polos seragam seperti Guru & Staf) */
+/* v100 digantikan oleh v170 (kicker rata kiri polos seragam seperti Guru & Staf) */
 
 @media (prefers-reduced-motion:reduce){}
 
@@ -3122,7 +3122,7 @@ html body #godegan-live-content #section-agenda .agenda-card{flex:0 0 auto!impor
 html body #godegan-live-content #section-agenda .agenda-date{flex:0 0 60px!important;min-width:60px!important;align-self:center!important;padding:6px 4px!important}
 
 
-/* v166 — Samakan tipografi Beranda (a.gd-nav-item) dengan menu dropdown
+/* v170 — Samakan tipografi Beranda (a.gd-nav-item) dengan menu dropdown
    (button.gd-nav-trigger). Berlaku untuk desktop; tidak mengubah ukuran
    dan susunan navigasi mobile yang diatur pada media query. */
 html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav .gd-nav-item,
@@ -3138,7 +3138,7 @@ html body #gdHeader:not(#x):not(#y):not(#z) .godegan-primary-nav .gd-nav-trigger
   text-rendering: optimizeLegibility;
 }
 
-/* v166: pembungkus "Mengenal Sekolah Kami" hijau lembut sage agar kartu program kontras & menonjol */
+/* v170: pembungkus "Mengenal Sekolah Kami" hijau lembut sage agar kartu program kontras & menonjol */
 html body .godegan-home-info{
   background:linear-gradient(180deg,#edf5ef 0%,#e5f0e8 100%)!important;
   border:1px solid #cce0d2!important;
@@ -3153,7 +3153,7 @@ html body .godegan-home-info .home-program-item{
 html body .godegan-home-info .home-program-item::before{
   border-radius:20px 20px 0 0;
 }
-/* v166: Seragamkan kicker/eyebrow di atas judul semua halaman seperti Guru & Tenaga Kependidikan
+/* v170: Seragamkan kicker/eyebrow di atas judul semua halaman seperti Guru & Tenaga Kependidikan
    (rata kiri, hijau tua uppercase polos, tanpa pil/latar/border pembungkus). */
 html body #gd-page :is(.gd-hero, .gd-ksp-hero, .gd-pub-hero) :is(.gd-kicker, .gd-eyebrow, .sd-eyebrow, .gd-ksp-badge, .gd-pub-badge) {
   display: block !important;
@@ -3190,7 +3190,7 @@ html body #gd-page :is(.gd-hero, .gd-ksp-hero, .gd-pub-hero) {
     text-align: left !important;
   }
 }
-/* v166: Mode SPA penuh untuk /p/perpustakaan.html (sembunyikan header & footer utama web) */
+/* v170: Mode SPA penuh untuk /p/perpustakaan.html (sembunyikan header & footer utama web) */
 html body.gd-lib-solo #gdHeader,
 html body.gd-lib-solo .centered-top-placeholder,
 html body.gd-lib-solo .gd-footer,
