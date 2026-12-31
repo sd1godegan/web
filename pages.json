@@ -1,0 +1,527 @@
+{
+  "ok": true,
+  "version": "1.2.55",
+  "generated_at": "2026-12-31T14:20:54+07:00",
+  "profil": {
+    "ok": true,
+    "profile": {
+      "nama_sekolah": "SD Negeri 1 Godegan",
+      "npsn": 20400529,
+      "status_sekolah": "Negeri",
+      "jenjang": "Sekolah Dasar",
+      "alamat": "Godegan, Trimurti, Srandakan, Kabupaten Bantul, Daerah Istimewa Yogyakarta",
+      "email_resmi": "sd01godegan@gmail.com",
+      "slogan": "GODEGAN BERSINAR",
+      "kepanjangan_slogan": "Berkarakter, Edukatif, Religius, Sehat dan Santun, Independen, Nasionalis, Ahli Keterampilan, Ramah",
+      "nama_perpustakaan": "Perpustakaan Kuncup Mekar 1",
+      "kepala_sekolah": "Jumaryati, S.Pd.",
+      "hari_sekolah": "5 hari",
+      "tahun_ajaran_kurikulum": "2026/2027",
+      "visi_sekolah": "Terwujudnya Manusia yang Bertakwa, Cerdas, Terampil, Mandiri, Berbudaya, Sehat, dan Berkarakter.",
+      "misi_sekolah": "1) Membimbing warga sekolah melaksanakan ibadah dan berakhlak mulia; 2) Mengefektifkan seluruh stakeholder dalam penyelenggaraan Proses Belajar Mengajar; 3) Membimbing murid menguasai ilmu pengetahuan dan teknologi; 4) Membimbing murid menguasai kompetensi keterampilan dan budaya; 5) Mewujudkan kondisi yang demokratis, agamis, dan aman; 6) Mewujudkan budaya melestarikan sumber daya yang ada di dalam dan sekitar sekolah; 7) Mewujudkan kondisi lingkungan sekolah yang sehat, bersih, dan ramah anak; 8) Mewujudkan murid yang menunjukkan Dimensi Profil Lulusan.",
+      "jumlah_siswa": 120,
+      "jumlah_rombel": 6,
+      "sambutan_kepsek": "Assalamu’alaikum warahmatullahi wabarakatuh.\n\nSelamat datang di situs resmi SD Negeri 1 Godegan. Melalui situs ini, kami ingin berbagi informasi, kegiatan, dan pencapaian murid kepada orang tua serta masyarakat.\n\nKami berkomitmen menghadirkan sekolah yang aman, ramah anak, dan menumbuhkan karakter sesuai semangat Godegan Bersinar. Dukungan orang tua dan masyarakat sangat berarti bagi tumbuh kembang anak-anak kita.\n\nWassalamu’alaikum warahmatullahi wabarakatuh."
+    }
+  },
+  "program_unggulan": {
+    "ok": true,
+    "type": "program_unggulan",
+    "total": 4,
+    "limit": 50,
+    "offset": 0,
+    "items": [
+      {
+        "id": "PRG-BUDAYA-AMAN",
+        "nama": "Budaya Sekolah Aman, Nyaman, Sehat, Inklusif, dan Menyenangkan",
+        "ringkasan": "Membangun lingkungan belajar yang melindungi, menghargai, menyehatkan, dan mendukung perkembangan setiap murid.",
+        "deskripsi": "Mengembangkan lima unsur budaya sekolah: aman dari kekerasan, diskriminasi, perundungan, ancaman, dan kekerasan digital; nyaman melalui lingkungan tertata dan hubungan positif; sehat melalui kebersihan, sanitasi, dan aktivitas fisik; inklusif dengan menghargai keberagaman dan kebutuhan murid; serta menyenangkan melalui pembelajaran interaktif, kreatif, aktif, dan reflektif.",
+        "sumber_data": "Kurikulum SD Negeri 1 Godegan 2026/2027, halaman 44–47",
+        "media_id": "",
+        "urutan": 1,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "PRG-PKJ",
+        "nama": "Pendidikan Khas Kejogjaan (PKJ)",
+        "ringkasan": "Mengintegrasikan nilai dan budaya lokal Yogyakarta ke dalam pengalaman belajar murid.",
+        "deskripsi": "Kegiatan dalam dokumen meliputi pengenalan budaya Yogyakarta melalui lagu dan permainan tradisional, kegiatan seni budaya, Gamelan Karawitan, serta kunjungan ke museum atau situs sejarah Yogyakarta. Nilai yang dicantumkan antara lain Hamemayu Hayuning Bawana, Paraning Dumadi, dan Manunggaling Kawula Gusti.",
+        "sumber_data": "Kurikulum SD Negeri 1 Godegan 2026/2027, halaman 47–50",
+        "media_id": "",
+        "urutan": 2,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "PRG-JAGOAN",
+        "nama": "Program JAGOAN",
+        "ringkasan": "Jadikan Anak Godegan Optimal dalam Aksara dan Numerasi.",
+        "deskripsi": "Program penguatan kemampuan membaca, pemahaman bacaan, dan berhitung dasar melalui pemetaan kemampuan awal, pembiasaan membaca dan berhitung dalam kegiatan sehari-hari, latihan singkat, pemantauan perkembangan, serta dukungan teman sebaya dan keluarga.",
+        "sumber_data": "Kurikulum SD Negeri 1 Godegan 2026/2027, halaman 50–52",
+        "media_id": "",
+        "urutan": 3,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "PRG-JAGA-TEMAN",
+        "nama": "Program JAGA TEMAN",
+        "ringkasan": "Penguatan budaya pertemanan yang aman, empatik, mandiri, dan anti-kekerasan.",
+        "deskripsi": "JAGA TEMAN menguatkan nilai Aman, Tertib, Empati, Mandiri, dan Anti-Kekerasan. Contoh aktivitas dalam dokumen meliputi Lingkaran Pagi, Papan Perasaan, Kata Ajaib, Kotak Pos & Wawancara, Bangku Sahabat, Agen Kebaikan, Duta Harian, Dewan Kelas Mini, Kakak Asuh Lintas Kelas, dan Jurnal Syukur Harian.",
+        "sumber_data": "Kurikulum SD Negeri 1 Godegan 2026/2027, halaman 53–55",
+        "media_id": "",
+        "urutan": 4,
+        "gambar_urls": [],
+        "gambar_url": ""
+      }
+    ]
+  },
+  "ekstrakurikuler": {
+    "ok": true,
+    "type": "ekstrakurikuler",
+    "total": 7,
+    "limit": 50,
+    "offset": 0,
+    "items": [
+      {
+        "id": "EXK-PRAMUKA",
+        "nama": "Pramuka (Wajib)",
+        "deskripsi": "Kegiatan kepramukaan untuk kelas I–VI.",
+        "jadwal": "Selasa, 15.30–17.00",
+        "media_id": "",
+        "urutan": 1,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "EXK-SENI-TARI",
+        "nama": "Seni Tari",
+        "deskripsi": "Kegiatan seni tari untuk kelas I–VI.",
+        "jadwal": "Jumat, 12.30–14.00",
+        "media_id": "",
+        "urutan": 2,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "EXK-KARAWITAN",
+        "nama": "Karawitan",
+        "deskripsi": "Kegiatan seni karawitan untuk kelas IV–V.",
+        "jadwal": "Senin, 15.30–17.00",
+        "media_id": "",
+        "urutan": 3,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "EXK-KOMPUTER",
+        "nama": "Komputer",
+        "deskripsi": "Kegiatan pengembangan keterampilan komputer untuk kelas III–VI.",
+        "jadwal": "Sesuai jadwal kelas",
+        "media_id": "",
+        "urutan": 4,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "EXK-ENGLISH-CLUB",
+        "nama": "English Club",
+        "deskripsi": "Kegiatan pengembangan bahasa Inggris untuk kelas I–II.",
+        "jadwal": "Senin, 12.00–14.00",
+        "media_id": "",
+        "urutan": 5,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "EXK-MELUKIS",
+        "nama": "Melukis",
+        "deskripsi": "Kegiatan seni rupa dan pengembangan kreativitas untuk kelas I–VI.",
+        "jadwal": "Rabu, 13.30–15.00",
+        "media_id": "",
+        "urutan": 6,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "EXK-MENYANYI",
+        "nama": "Menyanyi",
+        "deskripsi": "Kegiatan seni suara untuk kelas I–VI.",
+        "jadwal": "Sabtu, 07.30–09.00",
+        "media_id": "",
+        "urutan": 7,
+        "gambar_urls": [],
+        "gambar_url": ""
+      }
+    ]
+  },
+  "intrakurikuler": {
+    "ok": false,
+    "code": "INVALID_TYPE",
+    "message": "Jenis konten tidak tersedia."
+  },
+  "kokurikuler": {
+    "ok": false,
+    "code": "INVALID_TYPE",
+    "message": "Jenis konten tidak tersedia."
+  },
+  "pembiasaan": {
+    "ok": false,
+    "code": "INVALID_TYPE",
+    "message": "Jenis konten tidak tersedia."
+  },
+  "unduhan": {
+    "ok": true,
+    "type": "unduhan",
+    "total": 3,
+    "limit": 50,
+    "offset": 0,
+    "items": [
+      {
+        "id": "PUB-2026-KSP",
+        "judul": "Kurikulum SD Negeri 1 Godegan TA 2026/2027 (KSP Final)",
+        "kategori": "Kurikulum",
+        "deskripsi": "Dokumen final Kurikulum Satuan Pendidikan yang telah diverifikasi dan disahkan.",
+        "media_id": "",
+        "nama_file": "Kurikulum SD Negeri 1 Godegan 26-27 (Final).pdf",
+        "tanggal": "2026-07-06T17:00:00.000Z"
+      },
+      {
+        "id": "PUB-2026-KAL",
+        "judul": "Kalender Pendidikan SD Negeri 1 Godegan TA 2026/2027",
+        "kategori": "Kalender & SK",
+        "deskripsi": "Jadwal hari belajar efektif, MPLS, asesmen sumatif, dan hari libur sekolah.",
+        "media_id": "",
+        "nama_file": "Kalender Pendidikan 2026-2027.pdf",
+        "tanggal": "2026-07-06T17:00:00.000Z"
+      },
+      {
+        "id": "PUB-2026-BOS",
+        "judul": "Laporan Realisasi Penggunaan Dana BOS",
+        "kategori": "BOS & Keuangan",
+        "deskripsi": "Ringkasan transparansi penggunaan dana BOS sebagai bentuk akuntabilitas publik.",
+        "media_id": "",
+        "nama_file": "Laporan BOS 2026.pdf",
+        "tanggal": "2026-11-30T17:00:00.000Z"
+      }
+    ]
+  },
+  "fasilitas": {
+    "ok": true,
+    "type": "fasilitas",
+    "total": 13,
+    "limit": 50,
+    "offset": 0,
+    "items": [
+      {
+        "id": "FAS-RUANG-KELAS",
+        "nama": "Ruang Kelas",
+        "deskripsi": "Enam ruang kelas untuk mendukung kegiatan belajar murid.",
+        "media_id": "",
+        "urutan": 1,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-RUANG-GURU",
+        "nama": "Ruang Guru",
+        "deskripsi": "Ruang kerja dan koordinasi pendidik.",
+        "media_id": "",
+        "urutan": 2,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-RUANG-KEPSEK",
+        "nama": "Ruang Kepala Sekolah",
+        "deskripsi": "Ruang kerja kepala sekolah.",
+        "media_id": "",
+        "urutan": 3,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-TU",
+        "nama": "Ruang Tata Usaha",
+        "deskripsi": "Ruang layanan administrasi sekolah.",
+        "media_id": "",
+        "urutan": 4,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-PERPUSTAKAAN",
+        "nama": "Perpustakaan Kuncup Mekar 1",
+        "deskripsi": "Ruang koleksi buku dan layanan literasi bagi warga sekolah.",
+        "media_id": "",
+        "urutan": 5,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-LAB-KOMPUTER",
+        "nama": "Laboratorium Komputer",
+        "deskripsi": "Ruang pendukung pembelajaran komputer dan keterampilan digital.",
+        "media_id": "",
+        "urutan": 6,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-TOILET",
+        "nama": "Toilet dan Sanitasi",
+        "deskripsi": "Fasilitas sanitasi yang dalam dokumen kurikulum terdiri atas empat toilet murid dan dua toilet pendidik/tenaga kependidikan.",
+        "media_id": "",
+        "urutan": 7,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-MUSALA",
+        "nama": "Musala",
+        "deskripsi": "Tempat ibadah dan kegiatan pembiasaan keagamaan warga sekolah.",
+        "media_id": "",
+        "urutan": 8,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-PARKIR",
+        "nama": "Area Parkir",
+        "deskripsi": "Area parkir untuk mendukung ketertiban lingkungan sekolah.",
+        "media_id": "",
+        "urutan": 9,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-LAPANGAN",
+        "nama": "Lapangan Olahraga",
+        "deskripsi": "Area kegiatan olahraga dan aktivitas jasmani murid.",
+        "media_id": "",
+        "urutan": 10,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-KANTIN",
+        "nama": "Kantin Sekolah",
+        "deskripsi": "Area kantin untuk mendukung kebutuhan makanan dan minuman warga sekolah.",
+        "media_id": "",
+        "urutan": 11,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-UKS",
+        "nama": "Ruang UKS",
+        "deskripsi": "Ruang pendukung layanan kesehatan sekolah dan pertolongan pertama.",
+        "media_id": "",
+        "urutan": 12,
+        "gambar_urls": [],
+        "gambar_url": ""
+      },
+      {
+        "id": "FAS-KARAWITAN",
+        "nama": "Ruang Karawitan",
+        "deskripsi": "Ruang kegiatan seni karawitan dan pelestarian budaya.",
+        "media_id": "",
+        "urutan": 13,
+        "gambar_urls": [],
+        "gambar_url": ""
+      }
+    ]
+  },
+  "staf": {
+    "ok": true,
+    "type": "staf",
+    "total": 13,
+    "limit": 100,
+    "offset": 0,
+    "items": [
+      {
+        "id": 10,
+        "nama": "Jumaryati, S.Pd.",
+        "jabatan": "Kepala Sekolah",
+        "media_id": "MED-28BA09CD770B4F86",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 1,
+        "gambar_url": "https://drive.google.com/thumbnail?id=1LXsANC5iwoM7JqF6Yku_WActttm2Eleb&sz=w640"
+      },
+      {
+        "id": 11,
+        "nama": "Nur Wahyuni, S.Pd.",
+        "jabatan": "Administrator",
+        "media_id": "",
+        "poster_media_id": "MED-E898BA676EEB4EC1",
+        "deskripsi": "",
+        "urutan": 2,
+        "poster_url": "https://drive.google.com/thumbnail?id=1RWJIPQXsCC-UjVm-QALI27i9Ed8x63Ad&sz=w800"
+      },
+      {
+        "id": 12,
+        "nama": "Liliana Fitrani, S.Pd.",
+        "jabatan": "Pustakawan",
+        "media_id": "",
+        "poster_media_id": "MED-82EB7C6111D04AF6",
+        "deskripsi": "",
+        "urutan": 3,
+        "poster_url": "https://drive.google.com/thumbnail?id=1vQAIatWf6z3N-8XaMWoXKl39a9ahtwCX&sz=w800"
+      },
+      {
+        "id": 13,
+        "nama": "Maryanta",
+        "jabatan": "Penjaga Sekolah",
+        "media_id": "",
+        "poster_media_id": "MED-405916ADCDF44030",
+        "deskripsi": "",
+        "urutan": 4,
+        "poster_url": "https://drive.google.com/thumbnail?id=1a8CaGnGnhIz_8Cv1hzsyTAHKuRbRVoxk&sz=w800"
+      },
+      {
+        "id": 7,
+        "nama": "Prihwiyatiningsih, S.Pd.",
+        "jabatan": "Guru Kelas 1",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 5
+      },
+      {
+        "id": 3,
+        "nama": "Erni Palupi, S.Pd.",
+        "jabatan": "Guru Kelas 2",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 6
+      },
+      {
+        "id": 2,
+        "nama": "Diah Nurhidayati, S.Pd.",
+        "jabatan": "Guru Kelas 3",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 7
+      },
+      {
+        "id": 9,
+        "nama": "Wahyuningrum Pratiwi, S.Pd.",
+        "jabatan": "Guru Kelas 4",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 8
+      },
+      {
+        "id": 6,
+        "nama": "Nur Ika Sudaryani, S.Pd.",
+        "jabatan": "Guru Kelas 5",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 9
+      },
+      {
+        "id": 4,
+        "nama": "Fitriyana, S.Pd.",
+        "jabatan": "Guru Kelas 6",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 10
+      },
+      {
+        "id": 5,
+        "nama": "Rohana ",
+        "jabatan": "Guru Bahasa Inggris",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 11
+      },
+      {
+        "id": 8,
+        "nama": "Suhartinah, S.Pd.",
+        "jabatan": "Guru Olahraga",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 12
+      },
+      {
+        "id": 1,
+        "nama": "Ardika Riski Rahmawan, S.Pd.",
+        "jabatan": "Guru PAI",
+        "media_id": "",
+        "poster_media_id": "",
+        "deskripsi": "",
+        "urutan": 13
+      }
+    ]
+  },
+  "stats": {
+    "ok": true,
+    "stats": {
+      "murid": 120,
+      "jumlah_siswa": 120,
+      "siswa_l": 67,
+      "siswa_p": 53,
+      "jumlah_siswa_l": 67,
+      "jumlah_siswa_p": 53,
+      "per_kelas": [
+        {
+          "kelas": "1",
+          "jumlah": 20,
+          "l": 10,
+          "p": 10
+        },
+        {
+          "kelas": "2",
+          "jumlah": 18,
+          "l": 13,
+          "p": 5
+        },
+        {
+          "kelas": "3",
+          "jumlah": 26,
+          "l": 14,
+          "p": 12
+        },
+        {
+          "kelas": "4",
+          "jumlah": 15,
+          "l": 7,
+          "p": 8
+        },
+        {
+          "kelas": "5",
+          "jumlah": 23,
+          "l": 13,
+          "p": 10
+        },
+        {
+          "kelas": "6",
+          "jumlah": 18,
+          "l": 10,
+          "p": 8
+        }
+      ],
+      "kehadiran_rata2": null,
+      "rasio_guru_murid": 9.2,
+      "guru_staf": 13,
+      "staf": 13,
+      "rombel": 6,
+      "jumlah_rombel": 6,
+      "ekstrakurikuler": 7,
+      "prestasi": 0
+    }
+  },
+  "banners": {
+    "ok": true,
+    "photos": {}
+  }
+}
