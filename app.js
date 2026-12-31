@@ -21,14 +21,15 @@
   var KEY='gd_home_v1',TTL=300000,STALE_MAX=86400000,listeners=[],latest=null,done=false,failed=false,preloadedSlide='';
   function preloadSlide(d){
     try{
+      var p=location.pathname||'/',isHome=(p==='/'||p==='/index.html'||p==='/index.htm');
+      if(!isHome)return;
       var s=d&&d.slider&&d.slider[0];
       var u=s&&(s.gambar_url||s.thumbnail_url||s.url||'');
       if(!u||u===preloadedSlide)return;
       preloadedSlide=u;
-      var l=document.createElement('link');
-      l.rel='preload';l.as='image';l.href=u;
-      try{l.fetchPriority='high';}catch(e){}
-      document.head.appendChild(l);
+      var im=new Image();
+      try{im.referrerPolicy='no-referrer';im.fetchPriority='high';}catch(e){}
+      im.src=u;
     }catch(e){}
   }
   var needRevalidate=true;
