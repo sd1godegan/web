@@ -2719,6 +2719,12 @@ html[data-page="spmb"] :is(.post,.post-outer,.post-outer-container,.post-body,.i
   html body #gdHeader:not(#x):not(#y):not(#z) .gd-nav-dd.is-open > .gd-nav-menu {
     display: flex !important;
   }
+  html body #gdHeader:not(#x):not(#y):not(#z) .gd-nav-links:has(.gd-nav-dd:hover) .gd-nav-dd:not(:hover) > .gd-nav-menu {
+    display: none !important;
+  }
+  html body #gdHeader:not(#x):not(#y):not(#z) .gd-nav-links:has(.gd-nav-dd:focus-within) .gd-nav-dd.is-open:not(:focus-within):not(:hover) > .gd-nav-menu {
+    display: none !important;
+  }
   html body #gdHeader:not(#x):not(#y):not(#z) .gd-nav-menu a {
     display: flex !important;
     align-items: center !important;
